@@ -51,10 +51,7 @@ header{
 .logo span,h1 span{color:var(--purple)}
 
 nav{display:flex;gap:22px;font-size:14px;font-weight:700}
-nav a{
-  position:relative;
-  transition:color .3s;
-}
+nav a{position:relative;transition:color .3s}
 nav a:after{
   content:"";
   position:absolute;
@@ -411,6 +408,88 @@ footer a:hover{color:#d7b5ff}
   50%{background-position:100% 50%}
 }
 
+/* ALTERNATING DARK AND LIGHT SECTIONS */
+main > section:nth-of-type(odd){
+  background:#ffffff;
+  color:#19182d;
+}
+
+main > section:nth-of-type(even){
+  background:#10101d;
+  color:#ffffff;
+}
+
+/* DARK SECTION TEXT */
+main > section:nth-of-type(even) h1,
+main > section:nth-of-type(even) h2,
+main > section:nth-of-type(even) h3,
+main > section:nth-of-type(even) strong{
+  color:#ffffff;
+}
+
+main > section:nth-of-type(even) p,
+main > section:nth-of-type(even) .muted,
+main > section:nth-of-type(even) .lead{
+  color:#b8b5cc;
+}
+
+/* DARK CARDS */
+main > section:nth-of-type(even) .card{
+  background:#1b1a2b;
+  border:1px solid #343149;
+  color:#ffffff;
+  box-shadow:0 10px 35px #00000020;
+}
+
+main > section:nth-of-type(even) .card p{
+  color:#b8b5cc;
+}
+
+main > section:nth-of-type(even) .card:hover{
+  border-color:#896cff;
+  box-shadow:0 18px 45px #7052ed30;
+}
+
+/* DARK TAGS AND BUTTONS */
+main > section:nth-of-type(even) .tag{
+  background:#292442;
+  color:#c5b6ff;
+}
+
+main > section:nth-of-type(even) .btn.alt{
+  background:#201e32;
+  color:#ffffff;
+  border-color:#48435f;
+}
+
+/* DARK FORM FIELDS */
+main > section:nth-of-type(even) input,
+main > section:nth-of-type(even) textarea,
+main > section:nth-of-type(even) select{
+  background:#1b1a2b;
+  color:#ffffff;
+  border-color:#39364e;
+}
+
+main > section:nth-of-type(even) input::placeholder,
+main > section:nth-of-type(even) textarea::placeholder{
+  color:#aaa5bd;
+}
+
+/* DARK HERO AND INTRO */
+main > section:nth-of-type(even).hero,
+main > section:nth-of-type(even).intro{
+  background:
+    radial-gradient(ellipse at 80% 10%,#35205b 0%,transparent 45%),
+    #10101d;
+}
+
+/* DARK ART */
+main > section:nth-of-type(even) .art{
+  background:linear-gradient(145deg,#292044,#42264b);
+  box-shadow:0 20px 70px #7052ed25;
+}
+
 /* RESPONSIVE */
 @media(max-width:800px){
   .hero-grid,.split,.contact{grid-template-columns:1fr}
@@ -444,90 +523,4 @@ footer a:hover{color:#d7b5ff}
     scroll-behavior:auto!important;
     transition-duration:.01ms!important;
   }
-  
-/* VELTRIX SEO - ALTERNATING DARK & LIGHT THEME */
-
-/* Alternate section backgrounds */
-main > section:nth-of-type(odd){
-  background:#ffffff;
-  color:#19182d;
 }
-
-main > section:nth-of-type(even){
-  background:#10101d;
-  color:#ffffff;
-}
-
-/* Dark section text */
-main > section:nth-of-type(even) h1,
-main > section:nth-of-type(even) h2,
-main > section:nth-of-type(even) h3,
-main > section:nth-of-type(even) strong{
-  color:#ffffff;
-}
-
-main > section:nth-of-type(even) p,
-main > section:nth-of-type(even) .muted,
-main > section:nth-of-type(even) .lead{
-  color:#b8b5cc;
-}
-
-/* Dark cards */
-main > section:nth-of-type(even) .card{
-  background:#1b1a2b;
-  border:1px solid #343149;
-  color:#ffffff;
-  box-shadow:0 10px 35px #00000020;
-}
-
-main > section:nth-of-type(even) .card p{
-  color:#b8b5cc;
-}
-
-main > section:nth-of-type(even) .card:hover{
-  border-color:#896cff;
-  box-shadow:0 18px 45px #7052ed30;
-}
-
-/* Dark tags and buttons */
-main > section:nth-of-type(even) .tag{
-  background:#292442;
-  color:#c5b6ff;
-}
-
-main > section:nth-of-type(even) .btn.alt{
-  background:#201e32;
-  color:#ffffff;
-  border-color:#48435f;
-}
-
-/* Dark form fields */
-main > section:nth-of-type(even) input,
-main > section:nth-of-type(even) textarea,
-main > section:nth-of-type(even) select{
-  background:#1b1a2b;
-  color:#ffffff;
-  border-color:#39364e;
-}
-
-main > section:nth-of-type(even) input::placeholder,
-main > section:nth-of-type(even) textarea::placeholder{
-  color:#aaa5bd;
-}
-
-/* Dark hero and intro backgrounds */
-main > section:nth-of-type(even).hero,
-main > section:nth-of-type(even).intro{
-  background:
-    radial-gradient(ellipse at 80% 10%,#35205b 0%,transparent 45%),
-    #10101d;
-}
-
-/* Purple glow */
-main > section:nth-of-type(even) .art{
-  background:linear-gradient(145deg,#292044,#42264b);
-  box-shadow:0 20px 70px #7052ed25;
-}
-
-}
-
