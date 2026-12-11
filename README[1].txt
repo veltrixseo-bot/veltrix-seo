@@ -1,0 +1,1 @@
+Upload all 9 files to the root of your GitHub repository. Home: index.html. Brand: Veltrix SEO. Email: veltrixseo@gmail.com.
