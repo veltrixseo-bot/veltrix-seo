@@ -524,3 +524,35 @@ main > section:nth-of-type(even) .art{
     transition-duration:.01ms!important;
   }
 }
+
+/* HOME PAGE BLACK AND WHITE SECTIONS */
+
+main > section:nth-child(2){
+  background:#10101d !important;
+  color:#ffffff !important;
+}
+
+main > section:nth-child(2) h1,
+main > section:nth-child(2) h2,
+main > section:nth-child(2) h3{
+  color:#ffffff !important;
+}
+
+main > section:nth-child(2) p{
+  color:#b8b5cc !important;
+}
+
+main > section:nth-child(2) .card{
+  background:#1b1a2b !important;
+  color:#ffffff !important;
+  border-color:#343149 !important;
+}
+
+main > section:nth-child(2) .card p{
+  color:#b8b5cc !important;
+}
+
+main > section:nth-child(3){
+  background:#ffffff !important;
+  color:#19182d !important;
+}
