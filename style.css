@@ -556,3 +556,36 @@ main > section:nth-child(3){
   background:#ffffff !important;
   color:#19182d !important;
 }
+
+/* NEON PINK-PURPLE BORDER ANIMATION */
+.card {
+  position: relative;
+  isolation: isolate;
+  border: 1px solid transparent;
+  background:
+    linear-gradient(#ffffff, #ffffff) padding-box,
+    linear-gradient(120deg, #ff4fd8, #8b5cf6, #ff4fd8) border-box;
+  background-size: 100% 100%, 200% 200%;
+  animation: neonBorder 4s linear infinite;
+  transition: transform .35s ease, box-shadow .35s ease;
+}
+
+@keyframes neonBorder {
+  0% { background-position: 0 0, 0% 50%; }
+  100% { background-position: 0 0, 200% 50%; }
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 0 12px #d66ac455, 0 0 28px #8b5cf655;
+}
+
+/* DARK SECTION CARDS */
+main > section:nth-child(2) .card {
+  background:
+    linear-gradient(#1b1a2b, #1b1a2b) padding-box,
+    linear-gradient(120deg, #ff4fd8, #8b5cf6, #ff4fd8) border-box !important;
+  background-size: 100% 100%, 200% 200% !important;
+  animation: neonBorder 4s linear infinite;
+}
+
