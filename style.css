@@ -730,3 +730,93 @@ main > section:nth-of-type(even) .art {
     transition-duration: .01ms !important;
   }
 }
+
+/* VELTRIX SEO - 3D CARD HOVER EFFECTS */
+
+.card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition:
+    transform 0.45s cubic-bezier(.2,.8,.2,1),
+    box-shadow 0.45s ease,
+    border-color 0.45s ease;
+  will-change: transform;
+  overflow: hidden;
+}
+
+.card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(
+    125deg,
+    transparent 20%,
+    rgba(255,255,255,0.55) 45%,
+    transparent 70%
+  );
+  transform: translateX(-130%);
+  transition: transform 0.7s ease;
+}
+
+.card:hover {
+  transform: perspective(900px) translateY(-12px) rotateX(5deg) rotateY(-4deg) scale(1.025);
+  box-shadow:
+    0 20px 45px rgba(112,82,237,0.20),
+    0 0 22px rgba(214,106,196,0.25);
+  z-index: 5;
+}
+
+.card:hover::after {
+  transform: translateX(130%);
+}
+
+.card .ico {
+  transition: transform 0.45s ease;
+}
+
+.card:hover .ico {
+  transform: translateZ(35px) scale(1.18) rotate(-8deg);
+}
+
+.card h3,
+.card p {
+  transition: transform 0.4s ease;
+}
+
+.card:hover h3 {
+  transform: translateZ(22px);
+}
+
+.card:hover p {
+  transform: translateZ(12px);
+}
+
+@media (hover: none), (max-width: 768px) {
+  .card:hover {
+    transform: none;
+    box-shadow: none;
+  }
+
+  .card:hover .ico,
+  .card:hover h3,
+  .card:hover p {
+    transform: none;
+  }
+
+  .card::after {
+    display: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card::after,
+  .card .ico,
+  .card h3,
+  .card p {
+    transition: none !important;
+  }
+}
+
