@@ -2,22 +2,1103 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Veltrix SEO helps businesses improve search visibility, strengthen their online presence and grow through strategic SEO and social media marketing.">
-  <meta name="theme-color" content="#ffffff">
-  <title>Veltrix SEO | Smarter Digital Growth</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Veltrix SEO | Smarter Search. Stronger Growth.</title>
+
+<meta name="description" content="Veltrix SEO helps businesses grow with technical SEO, on-page SEO, off-page SEO, local SEO, GEO, AEO and digital marketing strategies.">
+
+<meta name="theme-color" content="#080d19">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+/* ==================================
+   VELTRIX SEO - COMPLETE HOMEPAGE
+================================== */
+
+:root {
+  --bg: #080d19;
+  --bg2: #0d1728;
+  --card: #111e32;
+  --white: #f5f8ff;
+  --muted: #9aaac0;
+  --blue: #718cff;
+  --cyan: #5bd9e7;
+  --green: #83e9c2;
+  --border: rgba(170,195,235,.14);
+  --max: 1200px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  overflow-x: hidden;
+  line-height: 1.7;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+.container {
+  width: min(var(--max), calc(100% - 48px));
+  margin: auto;
+}
+
+.gradient {
+  background: linear-gradient(110deg,#8198ff,#59dce5,#91edc8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
+  background:
+    radial-gradient(ellipse at 80% 5%,rgba(83,110,255,.16),transparent 35%),
+    radial-gradient(ellipse at 5% 55%,rgba(43,189,205,.07),transparent 35%),
+    #080d19;
+}
+
+/* BACKGROUND GRID */
+
+.background-grid {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  opacity: .17;
+  background-image:
+    linear-gradient(rgba(180,205,245,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(180,205,245,.07) 1px,transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom,black,transparent);
+}
+
+/* NAVIGATION */
+
+header {
+  height: 82px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,13,25,.85);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font: 800 25px 'Manrope',sans-serif;
+  letter-spacing: -1.5px;
+}
+
+.logo span {
+  color: var(--cyan);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 29px;
+}
+
+.nav-links a {
+  color: #b9c6d9;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.nav-links a:hover {
+  color: var(--cyan);
+}
+
+.nav-button,
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background: linear-gradient(110deg,#718cff,#54d7e4);
+  color: #07101c;
+  font-weight: 800;
+  font-size: 13px;
+  transition: .3s;
+  border: none;
+}
+
+.nav-button:hover,
+.button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(84,180,225,.24);
+}
+
+.button-outline {
+  background: rgba(255,255,255,.035);
+  border: 1px solid var(--border);
+  color: white;
+}
+
+.menu-toggle {
+  display: none;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  padding: 110px 0 95px;
+  min-height: 690px;
+  display: flex;
+  align-items: center;
+  isolation: isolate;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #a9dce9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--green);
+  animation: blink 2s infinite;
+}
+
+h1,h2,h3 {
+  font-family: 'Manrope',sans-serif;
+}
+
+.hero h1 {
+  font-size: clamp(48px,6vw,78px);
+  line-height: 1.08;
+  letter-spacing: -4px;
+  margin: 25px 0;
+}
+
+.hero-description {
+  color: #aab8cc;
+  font-size: 16px;
+  max-width: 550px;
+  line-height: 1.9;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 32px;
+}
+
+.hero-note {
+  margin-top: 25px;
+  color: #94a5bc;
+  font-size: 12px;
+}
+
+.hero-note span {
+  color: var(--green);
+  margin-right: 7px;
+}
+
+/* HERO ANIMATION */
+
+.hero-visual {
+  min-height: 460px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.glow-orb {
+  position: absolute;
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  background: radial-gradient(circle,rgba(83,135,255,.27),rgba(63,200,220,.08),transparent 70%);
+  animation: float 7s ease-in-out infinite;
+}
+
+.orbit {
+  position: absolute;
+  width: 400px;
+  height: 400px;
+  border: 1px solid rgba(115,180,235,.2);
+  border-radius: 50%;
+  animation: rotate 30s linear infinite;
+}
+
+.orbit::before {
+  content: "";
+  position: absolute;
+  top: 45px;
+  left: 55px;
+  width: 10px;
+  height: 10px;
+  background: var(--cyan);
+  border-radius: 50%;
+  box-shadow: 0 0 20px var(--cyan);
+}
+
+.dashboard {
+  width: min(440px,100%);
+  position: relative;
+  z-index: 2;
+  padding: 25px;
+  border: 1px solid rgba(170,205,245,.2);
+  border-radius: 17px;
+  background: linear-gradient(145deg,#172842,#0d192b);
+  box-shadow: 0 35px 90px rgba(0,0,0,.45);
+  animation: dashboardFloat 6s ease-in-out infinite;
+}
+
+.dash-top {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 17px;
+  border-bottom: 1px solid var(--border);
+  color: #9eafc5;
+  font-size: 11px;
+}
+
+.dash-label {
+  color: #8ea5c4;
+  font-size: 10px;
+  letter-spacing: 2px;
+  margin: 23px 0 7px;
+}
+
+.dashboard h3 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.dash-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.stat {
+  padding: 16px;
+  background: rgba(255,255,255,.035);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+.stat small {
+  display: block;
+  color: #9cabc0;
+  font-size: 10px;
+}
+
+.stat strong {
+  display: block;
+  font: 700 25px 'Manrope';
+  margin: 6px 0;
+}
+
+.stat em {
+  font-size: 10px;
+  font-style: normal;
+  color: var(--green);
+}
+
+.chart {
+  margin-top: 22px;
+  height: 125px;
+  background: repeating-linear-gradient(to bottom,transparent 0 30px,rgba(180,205,245,.07) 31px);
+}
+
+.chart svg {
+  width: 100%;
+  height: 100%;
+}
+
+.chart path {
+  fill: none;
+  stroke: url(#chartGradient);
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-dasharray: 600;
+  stroke-dashoffset: 600;
+  animation: drawChart 3s 1s forwards;
+}
+
+.floating-tag {
+  position: absolute;
+  z-index: 3;
+  background: #152740;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px 16px;
+  font-size: 11px;
+  box-shadow: 0 15px 35px #0005;
+  animation: float 5s infinite;
+}
+
+.tag-one {
+  top: 40px;
+  right: -5px;
+}
+
+.tag-two {
+  bottom: 45px;
+  left: -10px;
+  animation-delay: -2s;
+}
+
+/* COMMON SECTIONS */
+
+.section {
+  padding: 105px 0;
+  position: relative;
+}
+
+.section-dark {
+  background: linear-gradient(180deg,rgba(18,31,50,.65),rgba(10,18,31,.35));
+  border-top: 1px solid rgba(180,205,245,.07);
+  border-bottom: 1px solid rgba(180,205,245,.07);
+}
+
+.section-heading {
+  max-width: 720px;
+  text-align: center;
+  margin: 0 auto 50px;
+}
+
+.section-label {
+  color: #8fdce9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  display: inline-block;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  font-size: clamp(32px,4vw,49px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin-bottom: 16px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* INTRO */
+
+.intro-grid {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.intro-grid h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  letter-spacing: -2px;
+}
+
+.intro-grid p {
+  color: var(--muted);
+  font-size: 15px;
+  margin-bottom: 15px;
+}
+
+.text-link {
+  display: inline-block;
+  color: var(--cyan);
+  font-size: 13px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+/* SERVICES */
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.service-card {
+  position: relative;
+  padding: 28px;
+  border-radius: 13px;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg,#14243a,#0d192b);
+  overflow: hidden;
+  transition: .35s;
+}
+
+.service-card::before {
+  content: "";
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  top: -120px;
+  right: -100px;
+  background: rgba(83,151,255,.12);
+  filter: blur(35px);
+  opacity: 0;
+  transition: .35s;
+}
+
+.service-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(94,207,224,.5);
+}
+
+.service-card:hover::before {
+  opacity: 1;
+}
+
+.service-icon {
+  width: 45px;
+  height: 45px;
+  display: grid;
+  place-items: center;
+  background: rgba(108,144,255,.12);
+  border: 1px solid rgba(108,144,255,.2);
+  border-radius: 10px;
+  color: var(--cyan);
+  font-size: 21px;
+  margin-bottom: 22px;
+}
+
+.service-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.service-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.service-card a {
+  display: inline-block;
+  color: var(--cyan);
+  font-size: 12px;
+  font-weight: 700;
+  margin-top: 15px;
+}
+
+/* WHY US */
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.why-card {
+  display: flex;
+  gap: 15px;
+  padding: 23px;
+  border: 1px solid var(--border);
+  background: rgba(19,34,55,.65);
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.why-card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-5px);
+}
+
+.why-icon {
+  font-size: 22px;
+  color: var(--cyan);
+  flex-shrink: 0;
+}
+
+.why-card h3 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.why-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* PROCESS */
+
+.process-grid {
+  display: grid;
+  grid-template-columns: repeat(5,1fr);
+  gap: 13px;
+}
+
+.process-card {
+  padding: 23px 17px;
+  border-top: 1px solid rgba(99,196,225,.5);
+  background: linear-gradient(180deg,rgba(23,42,68,.65),transparent);
+}
+
+.process-number {
+  color: var(--blue);
+  font: 800 30px 'Manrope';
+}
+
+.process-card h3 {
+  font-size: 15px;
+  margin: 13px 0 8px;
+}
+
+.process-card p {
+  font-size: 12px;
+  color: var(--muted);
+}
+
+/* SEO FOCUS */
+
+.focus-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+  padding: 45px;
+  border: 1px solid var(--border);
+  border-radius: 17px;
+  background: radial-gradient(circle at 100% 0,rgba(74,190,213,.12),transparent 45%),#112037;
+}
+
+.focus-box h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  margin-bottom: 18px;
+}
+
+.focus-box p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.focus-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 17px;
+}
+
+.focus-list span {
+  font-size: 13px;
+  color: #d8e4f4;
+}
+
+.focus-list span::before {
+  content: "✓";
+  color: var(--green);
+  margin-right: 9px;
+}
+
+/* INDUSTRIES */
+
+.industry-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.industry {
+  padding: 12px 19px;
+  border: 1px solid var(--border);
+  border-radius: 40px;
+  background: rgba(255,255,255,.025);
+  color: #c4d1e3;
+  font-size: 13px;
+  transition: .3s;
+}
+
+.industry:hover {
+  color: white;
+  border-color: var(--cyan);
+  transform: translateY(-3px);
+}
+
+/* SOCIAL MEDIA */
+
+.social-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+}
+
+.social-box h2 {
+  font-size: 39px;
+  line-height: 1.2;
+  margin-bottom: 17px;
+}
+
+.social-box p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.social-services {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.social-item {
+  padding: 20px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--card);
+  font-size: 13px;
+  color: #d9e5f5;
+}
+
+/* PORTFOLIO */
+
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.portfolio-card {
+  padding: 28px;
+  min-height: 190px;
+  border: 1px solid var(--border);
+  border-radius: 13px;
+  background: linear-gradient(145deg,#14243b,#0c1728);
+  transition: .3s;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--cyan);
+}
+
+.portfolio-card small {
+  color: var(--cyan);
+  letter-spacing: 1px;
+}
+
+.portfolio-card h3 {
+  margin: 18px 0 9px;
+  font-size: 19px;
+}
+
+.portfolio-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* FAQ */
+
+.faq {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq details {
+  padding: 21px 5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font: 700 15px 'Manrope';
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "+";
+  color: var(--cyan);
+  font-size: 22px;
+}
+
+.faq details[open] summary::after {
+  content: "−";
+}
+
+.faq details p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-top: 14px;
+}
+
+/* CTA */
+
+.cta-box {
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  padding: 75px 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(105,185,235,.25);
+  background: radial-gradient(ellipse at 50% 0,rgba(86,139,255,.2),transparent 65%),#112037;
+}
+
+.cta-box h2 {
+  font-size: clamp(32px,4vw,49px);
+  margin: 15px auto;
+  line-height: 1.2;
+  max-width: 750px;
+}
+
+.cta-box p {
+  color: var(--muted);
+  max-width: 600px;
+  margin: 0 auto 25px;
+  font-size: 14px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 13px;
+  flex-wrap: wrap;
+}
+
+/* FOOTER */
+
+footer {
+  background: #070b14;
+  border-top: 1px solid var(--border);
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 35px;
+}
+
+.footer-about p {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 340px;
+  margin: 16px 0;
+}
+
+footer h3 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 10px;
+}
+
+.footer-links a,
+.footer-email {
+  font-size: 12px;
+  color: #a7b6ca;
+}
+
+.footer-links a:hover,
+.footer-email:hover {
+  color: var(--cyan);
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #75849a;
+  font-size: 11px;
+}
+
+/* REVEAL ANIMATION */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: .1s; }
+.delay-2 { transition-delay: .2s; }
+
+@keyframes blink {
+  50% { box-shadow: 0 0 0 9px rgba(131,233,194,0); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+@keyframes rotate {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dashboardFloat {
+  0%,100% { transform: translateY(0) rotateY(-5deg); }
+  50% { transform: translateY(-10px) rotateY(-3deg); }
+}
+
+@keyframes drawChart {
+  to { stroke-dashoffset: 0; }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+  .nav-links { gap: 15px; }
+  .nav-links a { font-size: 11px; }
+  .hero-grid { gap: 20px; }
+  .services-grid { grid-template-columns: repeat(2,1fr); }
+  .why-grid { grid-template-columns: repeat(2,1fr); }
+  .process-grid { grid-template-columns: repeat(3,1fr); }
+}
+
+@media(max-width:700px) {
+
+  .container {
+    width: calc(100% - 34px);
+  }
+
+  header { height: 70px; }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-button {
+    display: none;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 69px;
+    left: 0;
+    right: 0;
+    background: #0c1525;
+    padding: 15px 25px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 12px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .hero {
+    padding: 75px 0 60px;
+  }
+
+  .hero-grid,
+  .intro-grid,
+  .focus-box,
+  .social-box {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1 {
+    font-size: clamp(45px,12vw,65px);
+    letter-spacing: -2.8px;
+  }
+
+  .hero-description {
+    font-size: 14px;
+  }
+
+  .hero-visual {
+    min-height: 390px;
+    margin-top: 20px;
+  }
+
+  .dashboard {
+    width: 92%;
+    padding: 17px;
+  }
+
+  .orbit {
+    width: 320px;
+    height: 320px;
+  }
+
+  .glow-orb {
+    width: 300px;
+    height: 300px;
+  }
+
+  .tag-one { right: 0; }
+  .tag-two { left: 0; }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .intro-grid h2,
+  .focus-box h2,
+  .social-box h2 {
+    font-size: 34px;
+  }
+
+  .services-grid,
+  .why-grid,
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .process-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .focus-box {
+    padding: 28px;
+  }
+
+  .social-services {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-about {
+    grid-column: 1/-1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+}
+
+@media(max-width:390px) {
+  .process-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons .button {
+    width: 100%;
+  }
+
+  .hero-visual {
+    min-height: 350px;
+  }
+
+  .focus-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+</style>
 </head>
+
 <body>
 
+<!-- NAVIGATION -->
+
 <header>
-  <div class="wrap nav">
-    <a class="logo" href="index.html">Veltrix <span>SEO</span></a>
-    <nav>
+  <div class="container navbar">
+
+    <a href="index.html" class="logo">
+      Veltrix <span>SEO.</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
       <a href="index.html">Home</a>
       <a href="about.html">About</a>
       <a href="seo-services.html">SEO Services</a>
@@ -26,547 +1107,1010 @@
       <a href="pricing.html">Pricing</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a class="cta" href="contact.html">Let's Talk ↗</a>
+
+    <a href="contact.html" class="nav-button">
+      Let's Talk ↗
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
   </div>
 </header>
 
+
 <main>
 
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div>
-        <span class="tag">STRATEGY • CREATIVITY • DIGITAL GROWTH</span>
-        <h1>Build Your Digital Presence. <span>Grow With Confidence.</span></h1>
-        <p class="lead">Your business deserves to be discovered. Veltrix SEO combines search engine optimisation and social media marketing to help brands build visibility, reach relevant audiences and create a stronger online presence.</p>
-        <div class="actions">
-          <a class="btn" href="contact.html">Start Your Project ↗</a>
-          <a class="btn alt" href="seo-services.html">Explore Our Services</a>
-        </div>
-        <p><strong>Focused strategies. Meaningful work. Clear communication.</strong></p>
-      </div>
-      <div class="art">✦</div>
-    </div>
-  </section>
+<!-- HERO SECTION -->
 
-  <!-- INTRODUCTION -->
-  <section class="section">
-    <div class="wrap split">
-      <div>
-        <span class="tag">WELCOME TO VELTRIX SEO</span>
-        <h2>More Than Marketing. A Smarter Way To Grow Online.</h2>
-      </div>
-      <div>
-        <p class="lead">Having a website or social media profile is only the beginning. Your audience needs to find you, understand your value and feel confident choosing your business.</p>
-        <p>We focus on the digital foundations that make this possible. From improving website structure and search visibility to planning meaningful social media content, our approach is built around your business goals.</p>
-        <a class="btn" href="about.html">Discover Our Approach ↗</a>
-      </div>
-    </div>
-  </section>
+<section class="hero">
 
-  <!-- EXPERTISE -->
-  <section class="section soft">
-    <div class="wrap center">
-      <span class="tag">OUR EXPERTISE</span>
-      <h2>Digital Solutions Designed Around Your Goals</h2>
-      <p class="muted">A focused combination of search, content and strategy to strengthen your online presence.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">⌕</div>
-        <h3>Search Visibility</h3>
-        <p>Improve how your website is structured, understood and discovered through search engines.</p>
-      </article>
-      <article class="card">
-        <div class="ico">✦</div>
-        <h3>Brand Presence</h3>
-        <p>Build a consistent digital identity with thoughtful content and a clear communication style.</p>
-      </article>
-      <article class="card">
-        <div class="ico">↗</div>
-        <h3>Growth Strategy</h3>
-        <p>Prioritise the right digital activities based on your business, audience and objectives.</p>
-      </article>
-    </div>
-  </section>
+  <div class="background-grid"></div>
 
-  <!-- SERVICES -->
-  <section class="section">
-    <div class="wrap center">
-      <span class="tag">WHAT WE OFFER</span>
-      <h2>Complete Digital Marketing Support</h2>
-      <p class="muted">Explore practical services that help your business build a stronger and more effective online presence.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">🔍</div>
-        <h3>On-Page SEO</h3>
-        <p>Improve page titles, headings, content structure, internal links and other important website elements.</p>
-        <a class="tag" href="seo-services.html">Explore Service →</a>
-      </article>
-      <article class="card">
-        <div class="ico">🔗</div>
-        <h3>Off-Page SEO</h3>
-        <p>Strengthen your website's authority through relevant outreach and quality-focused backlink strategies.</p>
-        <a class="tag" href="seo-services.html">Explore Service →</a>
-      </article>
-      <article class="card">
-        <div class="ico">⚙</div>
-        <h3>Technical SEO</h3>
-        <p>Review website health, crawlability, indexing, site structure and technical optimisation opportunities.</p>
-        <a class="tag" href="seo-services.html">Explore Service →</a>
-      </article>
-      <article class="card">
-        <div class="ico">⌗</div>
-        <h3>Keyword Research</h3>
-        <p>Discover relevant search terms and understand the intent behind what your potential customers search for.</p>
-        <a class="tag" href="seo-services.html">Explore Service →</a>
-      </article>
-      <article class="card">
-        <div class="ico">◎</div>
-        <h3>Social Media Marketing</h3>
-        <p>Plan content, improve profile consistency and build a social media presence that reflects your brand.</p>
-        <a class="tag" href="social-media.html">Explore Service →</a>
-      </article>
-      <article class="card">
-        <div class="ico">✧</div>
-        <h3>SEO Strategy</h3>
-        <p>Bring research, optimisation and ongoing improvements together in a clear digital growth plan.</p>
-        <a class="tag" href="seo-services.html">Explore Service →</a>
-      </article>
-    </div>
-    <div class="wrap center" style="margin-top:35px">
-      <a class="btn" href="seo-services.html">View All SEO Services ↗</a>
-      <a class="btn alt" href="social-media.html">Social Media Services ↗</a>
-    </div>
-  </section>
+  <div class="container hero-grid">
 
-  <!-- WHY CHOOSE US -->
-  <section class="section">
-    <div class="wrap center">
-      <span class="tag">WHY VELTRIX SEO</span>
-      <h2>A Thoughtful Approach To Your Digital Growth</h2>
-      <p class="muted">Good digital marketing starts with understanding your business, making informed decisions and focusing on the work that matters.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">🎯</div>
-        <h3>Goal-Focused Planning</h3>
-        <p>We begin by understanding what your business wants to achieve and shape the strategy around those priorities.</p>
-      </article>
-      <article class="card">
-        <div class="ico">📊</div>
-        <h3>Research-Led Decisions</h3>
-        <p>Keyword research, website reviews and audience understanding help guide our recommendations.</p>
-      </article>
-      <article class="card">
-        <div class="ico">✍</div>
-        <h3>Quality-First Work</h3>
-        <p>We value relevant content, useful optimisation and meaningful digital activities over shortcuts.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🤝</div>
-        <h3>Clear Communication</h3>
-        <p>Know what is being worked on, why it matters and what the next steps look like.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🔄</div>
-        <h3>Continuous Improvement</h3>
-        <p>Digital performance changes. We believe in reviewing progress and refining the approach over time.</p>
-      </article>
-      <article class="card">
-        <div class="ico">💡</div>
-        <h3>Practical Solutions</h3>
-        <p>Recommendations should make sense for your website, resources, audience and business objectives.</p>
-      </article>
-    </div>
-  </section>
+    <div class="reveal show">
 
-  <!-- PROCESS -->
-  <section class="section soft">
-    <div class="wrap center">
-      <span class="tag">HOW WE WORK</span>
-      <h2>A Clear Process From Planning To Progress</h2>
-      <p class="muted">Every project starts with understanding. Each step builds on the one before it.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">01</div>
-        <h3>Understand</h3>
-        <p>We learn about your business, website, audience and the goals you want to work towards.</p>
-      </article>
-      <article class="card">
-        <div class="ico">02</div>
-        <h3>Research</h3>
-        <p>We review relevant keywords, competitors, website structure and improvement opportunities.</p>
-      </article>
-      <article class="card">
-        <div class="ico">03</div>
-        <h3>Plan</h3>
-        <p>We organise priorities and create a strategy that aligns with your business objectives.</p>
-      </article>
-      <article class="card">
-        <div class="ico">04</div>
-        <h3>Execute</h3>
-        <p>We work on agreed SEO and social media activities with attention to quality and consistency.</p>
-      </article>
-      <article class="card">
-        <div class="ico">05</div>
-        <h3>Review</h3>
-        <p>We evaluate progress, identify new opportunities and refine the next steps.</p>
-      </article>
-    </div>
-  </section>
-
-<!-- VELTRIX SEO GROWTH ANALYTICS -->
-<section class="section dark-section growth-dashboard">
-  <div class="wrap">
-
-    <div class="growth-heading">
-      <span class="growth-label">✦ THE POWER OF SEO</span>
-      <h2>Turn Search Insights Into <span>Smarter Growth.</span></h2>
-      <p>SEO is more than rankings. Understand your website, discover opportunities and make informed decisions through a structured optimisation strategy.</p>
-    </div>
-
-    <div class="growth-top">
-      <div class="growth-intro">
-        <span>THE VELTRIX SEO FRAMEWORK</span>
-        <h3>Every Improvement Starts With Insight.</h3>
-        <p>We bring keyword research, website optimisation, technical improvements and performance reviews together to create a clear direction for organic search.</p>
-        <a href="seo-services.html">Explore Our SEO Approach ↗</a>
+      <div class="eyebrow">
+        <span class="live-dot"></span>
+        STRATEGY · SEO · DIGITAL GROWTH
       </div>
 
-      <div class="growth-chart-card">
-        <div class="chart-header">
-          <div>
-            <span>ILLUSTRATIVE VISUAL</span>
-            <h3>Search Growth Journey</h3>
-          </div>
-          <span class="chart-status">SEO PROCESS</span>
+      <h1>
+        Search Smarter.<br>
+        Grow <span class="gradient">Stronger.</span><br>
+        Go Further.
+      </h1>
+
+      <p class="hero-description">
+        Your business deserves to be discovered.
+        Veltrix SEO combines intelligent search strategies,
+        meaningful optimisation and digital marketing
+        to help your brand reach the right audience
+        and build lasting online visibility.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="contact.html" class="button">
+          Start Your Growth Journey ↗
+        </a>
+
+        <a href="seo-services.html" class="button button-outline">
+          Explore SEO Services
+        </a>
+
+      </div>
+
+      <div class="hero-note">
+        <span>✦</span>
+        Research-led strategies. Clear priorities. Consistent growth.
+      </div>
+
+    </div>
+
+
+    <!-- ANIMATED SEO DASHBOARD -->
+
+    <div class="hero-visual reveal delay-1">
+
+      <div class="glow-orb"></div>
+      <div class="orbit"></div>
+
+      <div class="floating-tag tag-one">
+        ✦ Search Visibility
+      </div>
+
+      <div class="floating-tag tag-two">
+        ◎ Strategy First
+      </div>
+
+      <div class="dashboard">
+
+        <div class="dash-top">
+          <span>VELTRIX / SEARCH INSIGHTS</span>
+          <span>● ● ●</span>
         </div>
 
-        <div class="chart-legend">
-          <span><i></i> Optimisation journey</span>
+        <div class="dash-label">
+          YOUR DIGITAL GROWTH JOURNEY
         </div>
 
-        <div class="line-chart">
-          <div class="chart-y-labels">
-            <span>Progress</span>
-            <span>Review</span>
-            <span>Improve</span>
-            <span>Start</span>
+        <h3>Make Every Search Count.</h3>
+
+        <div class="dash-stats">
+
+          <div class="stat">
+            <small>STEP ONE</small>
+            <strong>01</strong>
+            <em>Research & Audit</em>
           </div>
 
-          <svg viewBox="0 0 600 230" preserveAspectRatio="none" role="img" aria-label="Illustrative upward SEO improvement journey">
+          <div class="stat">
+            <small>STEP TWO</small>
+            <strong>02</strong>
+            <em>Strategy & Growth</em>
+          </div>
+
+        </div>
+
+        <div class="chart">
+
+          <svg viewBox="0 0 400 125" preserveAspectRatio="none">
+
             <defs>
-              <linearGradient id="growthLine" x1="0" x2="1">
-                <stop offset="0%" stop-color="#7052ed"/>
-                <stop offset="100%" stop-color="#48d99a"/>
-              </linearGradient>
-              <linearGradient id="growthFill" x1="0" x2="0" y1="0" y2="1">
-                <stop offset="0%" stop-color="#48d99a" stop-opacity=".28"/>
-                <stop offset="100%" stop-color="#48d99a" stop-opacity="0"/>
+              <linearGradient id="chartGradient">
+                <stop offset="0%" stop-color="#718cff"/>
+                <stop offset="100%" stop-color="#5bd9e7"/>
               </linearGradient>
             </defs>
 
-            <g class="chart-grid-lines">
-              <path d="M0 35 H600 M0 85 H600 M0 135 H600 M0 185 H600"/>
-            </g>
+            <path d="M0 105 C45 98 45 80 92 88 S150 65 190 72 S255 42 290 51 S350 22 400 12"/>
 
-            <path class="growth-area" d="M0 190 C55 185 65 160 110 169 S175 145 220 150 S280 112 330 125 S395 83 440 92 S520 45 600 22 L600 210 L0 210 Z"/>
-
-            <path class="growth-line" d="M0 190 C55 185 65 160 110 169 S175 145 220 150 S280 112 330 125 S395 83 440 92 S520 45 600 22"/>
-
-            <circle class="growth-dot" cx="600" cy="22" r="6"/>
           </svg>
+
         </div>
 
-        <div class="chart-bottom-labels">
-          <span>Research</span>
-          <span>Optimisation</span>
-          <span>Authority</span>
-          <span>Review</span>
+        <div class="dash-top">
+          <span>Research → Optimisation</span>
+          <span>Growth Focus ↗</span>
         </div>
+
       </div>
-    </div>
 
-    <div class="growth-metrics">
-      <article class="metric-card">
-        <span>01</span>
-        <div class="metric-icon">⌕</div>
-        <h3>Keyword Discovery</h3>
-        <p>Identify relevant searches, audience intent and new keyword opportunities.</p>
-        <div class="metric-bars">
-          <i style="--bar:32%"></i><i style="--bar:55%"></i><i style="--bar:75%"></i><i style="--bar:92%"></i>
-        </div>
-      </article>
-
-      <article class="metric-card">
-        <span>02</span>
-        <div class="metric-icon">⚙</div>
-        <h3>Website Optimisation</h3>
-        <p>Improve content structure, technical foundations and page experience.</p>
-        <div class="metric-bars">
-          <i style="--bar:42%"></i><i style="--bar:65%"></i><i style="--bar:78%"></i><i style="--bar:95%"></i>
-        </div>
-      </article>
-
-      <article class="metric-card">
-        <span>03</span>
-        <div class="metric-icon">↗</div>
-        <h3>Performance Review</h3>
-        <p>Evaluate available search data and find opportunities for further improvement.</p>
-        <div class="metric-bars">
-          <i style="--bar:28%"></i><i style="--bar:48%"></i><i style="--bar:72%"></i><i style="--bar:88%"></i>
-        </div>
-      </article>
-    </div>
-
-    <div class="growth-footer">
-      <span>RESEARCH</span>
-      <b>→</b>
-      <span>OPTIMISE</span>
-      <b>→</b>
-      <span>IMPROVE</span>
-      <b>→</b>
-      <span>REVIEW</span>
     </div>
 
   </div>
+
 </section>
 
-  <!-- SEO DEEP DIVE -->
-  <section class="section">
-    <div class="wrap split">
+
+<!-- INTRO -->
+
+<section class="section">
+
+  <div class="container intro-grid">
+
+    <div class="reveal">
+
+      <span class="section-label">
+        WELCOME TO VELTRIX SEO
+      </span>
+
+      <h2>
+        More Than Marketing.
+        <span class="gradient">A Smarter Way To Grow.</span>
+      </h2>
+
+    </div>
+
+    <div class="reveal delay-1">
+
+      <p>
+        Having a website is only the beginning.
+        Your ideal audience needs to discover your business,
+        understand your value and feel confident choosing you.
+      </p>
+
+      <p>
+        At Veltrix SEO, we focus on building strong digital
+        foundations through search engine optimisation,
+        strategic content and consistent digital marketing.
+      </p>
+
+      <a href="about.html" class="text-link">
+        Discover Our Approach ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SERVICES -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">OUR EXPERTISE</span>
+
+      <h2>
+        SEO Solutions Designed For
+        <span class="gradient">Real Business Growth.</span>
+      </h2>
+
+      <p>
+        A complete range of search optimisation services
+        designed to improve visibility, strengthen authority
+        and help your website reach the right people.
+      </p>
+
+    </div>
+
+
+    <div class="services-grid">
+
+      <article class="service-card reveal">
+
+        <div class="service-icon">⌕</div>
+
+        <h3>Website SEO Audit</h3>
+
+        <p>
+          Discover technical issues, indexing problems,
+          content gaps and opportunities that can improve
+          your website's search performance.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-1">
+
+        <div class="service-icon">✧</div>
+
+        <h3>On-Page SEO</h3>
+
+        <p>
+          Optimise titles, meta descriptions, headings,
+          content structure and internal links to improve
+          page relevance and search visibility.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-2">
+
+        <div class="service-icon">⚙</div>
+
+        <h3>Technical SEO</h3>
+
+        <p>
+          Improve crawlability, indexing, website structure,
+          mobile usability and technical performance.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal">
+
+        <div class="service-icon">⌗</div>
+
+        <h3>Keyword Research</h3>
+
+        <p>
+          Find relevant keywords, analyse search intent
+          and identify opportunities to reach your
+          potential customers.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-1">
+
+        <div class="service-icon">↗</div>
+
+        <h3>Off-Page SEO & Link Building</h3>
+
+        <p>
+          Strengthen website authority through relevant
+          outreach, quality-focused backlinks and
+          strategic off-page optimisation.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-2">
+
+        <div class="service-icon">◎</div>
+
+        <h3>Local SEO</h3>
+
+        <p>
+          Improve local search visibility and help nearby
+          customers discover your business and services.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal">
+
+        <div class="service-icon">◈</div>
+
+        <h3>GEO – Generative Engine Optimisation</h3>
+
+        <p>
+          Prepare helpful, structured and trustworthy
+          content for generative search experiences.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-1">
+
+        <div class="service-icon">✳</div>
+
+        <h3>AEO – Answer Engine Optimisation</h3>
+
+        <p>
+          Structure useful information and clear answers
+          for answer-led search experiences.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+
+      <article class="service-card reveal delay-2">
+
+        <div class="service-icon">▤</div>
+
+        <h3>SEO Reporting & Strategy</h3>
+
+        <p>
+          Review performance, understand progress and
+          identify the next opportunities for improvement.
+        </p>
+
+        <a href="seo-services.html">Explore Service ↗</a>
+
+      </article>
+
+    </div>
+
+    <div style="text-align:center;margin-top:35px">
+
+      <a href="seo-services.html" class="button button-outline">
+        View All SEO Services ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- WHY VELTRIX -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">WHY VELTRIX SEO</span>
+
+      <h2>
+        A Thoughtful Approach To
+        <span class="gradient">Your Digital Growth.</span>
+      </h2>
+
+      <p>
+        Good SEO starts with understanding your business,
+        making informed decisions and focusing on work
+        that actually matters.
+      </p>
+
+    </div>
+
+
+    <div class="why-grid">
+
+      <div class="why-card reveal">
+        <div class="why-icon">◎</div>
+        <div>
+          <h3>Goal-Focused Planning</h3>
+          <p>Strategies built around your business objectives and audience.</p>
+        </div>
+      </div>
+
+      <div class="why-card reveal delay-1">
+        <div class="why-icon">⌕</div>
+        <div>
+          <h3>Research-Led Decisions</h3>
+          <p>Keyword research, competitor analysis and website insights.</p>
+        </div>
+      </div>
+
+      <div class="why-card reveal delay-2">
+        <div class="why-icon">✦</div>
+        <div>
+          <h3>Quality-First Work</h3>
+          <p>Relevant content, useful optimisation and meaningful improvements.</p>
+        </div>
+      </div>
+
+      <div class="why-card reveal">
+        <div class="why-icon">↗</div>
+        <div>
+          <h3>Clear Communication</h3>
+          <p>Understand the work, priorities and next steps.</p>
+        </div>
+      </div>
+
+      <div class="why-card reveal delay-1">
+        <div class="why-icon">⟳</div>
+        <div>
+          <h3>Continuous Improvement</h3>
+          <p>Review progress and refine your SEO strategy over time.</p>
+        </div>
+      </div>
+
+      <div class="why-card reveal delay-2">
+        <div class="why-icon">◇</div>
+        <div>
+          <h3>Practical Solutions</h3>
+          <p>Recommendations that make sense for your website and resources.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PROCESS -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">HOW WE WORK</span>
+
+      <h2>
+        From Research To
+        <span class="gradient">Meaningful Progress.</span>
+      </h2>
+
+      <p>
+        A structured process that keeps your SEO activities
+        focused, organised and aligned with your goals.
+      </p>
+
+    </div>
+
+
+    <div class="process-grid">
+
+      <div class="process-card reveal">
+        <div class="process-number">01</div>
+        <h3>Understand</h3>
+        <p>Learn about your business, website and objectives.</p>
+      </div>
+
+      <div class="process-card reveal delay-1">
+        <div class="process-number">02</div>
+        <h3>Research</h3>
+        <p>Analyse keywords, competitors and website health.</p>
+      </div>
+
+      <div class="process-card reveal delay-2">
+        <div class="process-number">03</div>
+        <h3>Plan</h3>
+        <p>Create a focused roadmap for your SEO priorities.</p>
+      </div>
+
+      <div class="process-card reveal delay-1">
+        <div class="process-number">04</div>
+        <h3>Execute</h3>
+        <p>Implement improvements with consistency and care.</p>
+      </div>
+
+      <div class="process-card reveal delay-2">
+        <div class="process-number">05</div>
+        <h3>Review</h3>
+        <p>Measure progress and identify new opportunities.</p>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- SEO FOCUS -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="focus-box reveal">
+
       <div>
-        <span class="tag">SEO THAT BUILDS FOUNDATIONS</span>
-        <h2>Help The Right Audience Discover Your Website</h2>
-        <p class="lead">Search engine optimisation is not just about adding keywords. It is about making your website useful, accessible and easier for search engines and people to understand.</p>
-        <p>Our SEO approach considers the complete picture: website content, technical health, search intent, internal structure and relevant authority-building activities.</p>
-        <a class="btn" href="seo-services.html">Explore SEO Solutions ↗</a>
-      </div>
-      <div class="card">
-        <h3>Our SEO Focus Areas</h3>
-        <ul class="check">
-          <li>Website and SEO audits</li>
-          <li>Keyword and competitor research</li>
-          <li>Content and on-page optimisation</li>
-          <li>Technical SEO improvements</li>
-          <li>Internal linking and site structure</li>
-          <li>Relevant backlink strategies</li>
-          <li>Performance review and refinement</li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
-  <!-- SOCIAL MEDIA -->
-  <section class="section">
-    <div class="wrap split">
-      <div class="card">
-        <div class="ico">◎</div>
-        <h3>Make Your Brand More Memorable</h3>
-        <p>Consistent social media activity helps your audience understand your brand, discover your products or services and stay connected with your business.</p>
-        <ul class="check">
-          <li>Social media profile management</li>
-          <li>Content planning and calendars</li>
-          <li>Creative content direction</li>
-          <li>Instagram marketing</li>
-          <li>Facebook marketing</li>
-          <li>Performance review</li>
-        </ul>
-        <a class="btn" href="social-media.html">Explore Social Media ↗</a>
-      </div>
-      <div>
-        <span class="tag">SOCIAL MEDIA MARKETING</span>
-        <h2>Turn Your Social Presence Into A Brand Experience</h2>
-        <p class="lead">Your social media should do more than fill a content calendar. It should communicate your identity, share useful information and create a consistent experience for your audience.</p>
-        <p>We help organise your social media efforts with a clear content direction and a practical approach to brand communication.</p>
-      </div>
-    </div>
-  </section>
+        <span class="section-label">
+          SEO THAT BUILDS FOUNDATIONS
+        </span>
 
-  <!-- INDUSTRIES -->
-  <section class="section soft">
-    <div class="wrap center">
-      <span class="tag">WHO WE HELP</span>
-      <h2>Digital Marketing For Different Business Needs</h2>
-      <p class="muted">Every industry has a different audience and a different customer journey. The strategy should reflect that.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">🛍</div>
-        <h3>E-commerce</h3>
-        <p>Improve product discovery, category visibility and the online shopping experience.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🏥</div>
-        <h3>Healthcare</h3>
-        <p>Build useful online information and help people discover relevant healthcare services.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🏠</div>
-        <h3>Real Estate</h3>
-        <p>Strengthen local visibility and present property-related services clearly online.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🎓</div>
-        <h3>Education</h3>
-        <p>Help courses, institutions and educational services reach interested audiences.</p>
-      </article>
-      <article class="card">
-        <div class="ico">💼</div>
-        <h3>Professional Services</h3>
-        <p>Communicate expertise and make service information easier for potential clients to find.</p>
-      </article>
-      <article class="card">
-        <div class="ico">🏪</div>
-        <h3>Local Businesses</h3>
-        <p>Support local discovery with relevant website content and a consistent digital presence.</p>
-      </article>
-    </div>
-  </section>
+        <h2>
+          Help The Right People
+          <span class="gradient">Find Your Website.</span>
+        </h2>
 
-  <!-- PORTFOLIO PREVIEW -->
-  <section class="section">
-    <div class="wrap center">
-      <span class="tag">OUR WORK</span>
-      <h2>Every Project Starts With A Clear Purpose</h2>
-      <p class="muted">Explore our portfolio to see project examples and the kind of digital work we focus on. We believe in presenting real work and honest project information.</p>
+        <p>
+          Search engine optimisation is more than adding
+          keywords. It is about creating a website that
+          people find useful and search engines can
+          understand.
+        </p>
+
+        <a href="seo-services.html" class="text-link">
+          Explore SEO Solutions ↗
+        </a>
+
+      </div>
+
+
+      <div class="focus-list">
+
+        <span>Website SEO Audits</span>
+        <span>Keyword Research</span>
+        <span>Search Intent Mapping</span>
+        <span>On-Page Optimisation</span>
+        <span>Technical SEO</span>
+        <span>Internal Linking</span>
+        <span>Link Building</span>
+        <span>Local SEO</span>
+        <span>GEO Optimisation</span>
+        <span>AEO Optimisation</span>
+        <span>Competitor Analysis</span>
+        <span>Monthly Reporting</span>
+
+      </div>
+
     </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">01</div>
+
+  </div>
+
+</section>
+
+
+<!-- SOCIAL MEDIA -->
+
+<section class="section section-dark">
+
+  <div class="container social-box">
+
+    <div class="reveal">
+
+      <span class="section-label">
+        SOCIAL MEDIA MARKETING
+      </span>
+
+      <h2>
+        Build A Brand That
+        <span class="gradient">People Remember.</span>
+      </h2>
+
+      <p>
+        Your online presence goes beyond search engines.
+        A consistent social media strategy helps your
+        business communicate its identity, share useful
+        content and build stronger audience connections.
+      </p>
+
+      <a href="social-media.html" class="button" style="margin-top:20px">
+        Explore Social Media Services ↗
+      </a>
+
+    </div>
+
+
+    <div class="social-services">
+
+      <div class="social-item">✦ Social Media Management</div>
+      <div class="social-item">▤ Content Planning</div>
+      <div class="social-item">◎ Instagram Marketing</div>
+      <div class="social-item">◈ Facebook Marketing</div>
+      <div class="social-item">✧ Creative Content</div>
+      <div class="social-item">↗ Performance Review</div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- INDUSTRIES -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">WHO WE HELP</span>
+
+      <h2>
+        Digital Marketing For
+        <span class="gradient">Different Business Needs.</span>
+      </h2>
+
+      <p>
+        Every industry has a different audience and
+        customer journey. Your strategy should reflect that.
+      </p>
+
+    </div>
+
+
+    <div class="industry-list reveal">
+
+      <span class="industry">E-commerce</span>
+      <span class="industry">Healthcare</span>
+      <span class="industry">Dental Clinics</span>
+      <span class="industry">Real Estate</span>
+      <span class="industry">Education</span>
+      <span class="industry">Professional Services</span>
+      <span class="industry">Home Services</span>
+      <span class="industry">Local Businesses</span>
+      <span class="industry">Hospitality</span>
+      <span class="industry">Restaurants</span>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- PORTFOLIO -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">OUR WORK</span>
+
+      <h2>
+        Every Project Starts With
+        <span class="gradient">A Clear Purpose.</span>
+      </h2>
+
+      <p>
+        Explore our portfolio to discover our approach
+        to SEO, digital marketing and brand presence.
+      </p>
+
+    </div>
+
+
+    <div class="portfolio-grid">
+
+      <div class="portfolio-card reveal">
+        <small>01 / SEO</small>
         <h3>SEO & Website Optimisation</h3>
-        <p>Explore website structure, content optimisation and search-focused improvements.</p>
-        <a class="tag" href="portfolio.html">View Portfolio →</a>
-      </article>
-      <article class="card">
-        <div class="ico">02</div>
-        <h3>Digital Brand Presence</h3>
-        <p>Discover how content planning and consistent communication can support a brand online.</p>
-        <a class="tag" href="portfolio.html">View Portfolio →</a>
-      </article>
-      <article class="card">
-        <div class="ico">03</div>
-        <h3>Marketing Strategy</h3>
-        <p>See how research, planning and execution come together in digital marketing projects.</p>
-        <a class="tag" href="portfolio.html">View Portfolio →</a>
-      </article>
-    </div>
-    <div class="wrap center" style="margin-top:30px">
-      <a class="btn" href="portfolio.html">Explore Portfolio ↗</a>
-    </div>
-  </section>
-
-  <!-- BENEFITS -->
-  <section class="section">
-    <div class="wrap center">
-      <span class="tag">THE BIGGER PICTURE</span>
-      <h2>Build A Stronger Digital Foundation</h2>
-      <p class="muted">A consistent digital strategy can help your business create long-term opportunities.</p>
-    </div>
-    <div class="wrap cards">
-      <article class="card">
-        <div class="ico">⌕</div>
-        <h3>Better Discoverability</h3>
-        <p>Make it easier for relevant audiences to find useful information about your business.</p>
-      </article>
-      <article class="card">
-        <div class="ico">✧</div>
-        <h3>Consistent Branding</h3>
-        <p>Present a clearer identity across your website and social media channels.</p>
-      </article>
-      <article class="card">
-        <div class="ico">📈</div>
-        <h3>Informed Decisions</h3>
-        <p>Use research and performance insights to decide where your marketing efforts should go next.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section soft">
-    <div class="wrap center">
-      <span class="tag">FREQUENTLY ASKED QUESTIONS</span>
-      <h2>Questions About Working With Veltrix SEO?</h2>
-      <p class="muted">Here are some useful answers to help you understand our services and approach.</p>
-    </div>
-    <div class="wrap" style="max-width:850px">
-      <details class="card">
-        <summary><strong>What services does Veltrix SEO provide?</strong></summary>
-        <p>We provide SEO services including on-page SEO, off-page SEO, technical SEO, keyword research, link building and SEO strategy. We also offer social media marketing support.</p>
-      </details>
-      <details class="card">
-        <summary><strong>Can I choose only one service?</strong></summary>
-        <p>Yes. You can discuss an individual service or a combination of services depending on your business needs and priorities.</p>
-      </details>
-      <details class="card">
-        <summary><strong>How do you start an SEO project?</strong></summary>
-        <p>We begin by understanding your website and business goals. Research and review help identify opportunities before an appropriate strategy is planned.</p>
-      </details>
-      <details class="card">
-        <summary><strong>How long does SEO take to show progress?</strong></summary>
-        <p>SEO is an ongoing process. The time needed to see meaningful changes depends on your website, competition, industry, current condition and the work involved. No specific ranking timeline can be guaranteed.</p>
-      </details>
-      <details class="card">
-        <summary><strong>Do you offer customised packages?</strong></summary>
-        <p>Project requirements can differ. Contact us with your goals and requirements to discuss a suitable scope and quotation.</p>
-      </details>
-      <details class="card">
-        <summary><strong>How can I contact Veltrix SEO?</strong></summary>
-        <p>You can visit our contact page or email us directly at veltrixseo@gmail.com to discuss your project.</p>
-      </details>
-    </div>
-  </section>
-
-  <!-- FINAL CTA -->
-  <section class="section">
-    <div class="wrap center">
-      <span class="tag">LET'S BUILD SOMETHING BETTER</span>
-      <h2>Ready To Strengthen Your Digital Presence?</h2>
-      <p class="lead">Tell us about your business, your challenges and what you want to achieve. Let's explore the right digital marketing direction for your next stage.</p>
-      <div class="actions" style="justify-content:center">
-        <a class="btn" href="contact.html">Let's Talk About Your Project ↗</a>
-        <a class="btn alt" href="mailto:veltrixseo@gmail.com">Email Veltrix SEO</a>
+        <p>Search-focused improvements, website structure and content strategy.</p>
       </div>
+
+      <div class="portfolio-card reveal delay-1">
+        <small>02 / SOCIAL</small>
+        <h3>Digital Brand Presence</h3>
+        <p>Creative content planning and consistent online communication.</p>
+      </div>
+
+      <div class="portfolio-card reveal delay-2">
+        <small>03 / STRATEGY</small>
+        <h3>Digital Growth Strategy</h3>
+        <p>Research, planning and execution for stronger digital foundations.</p>
+      </div>
+
     </div>
-  </section>
+
+    <div style="text-align:center;margin-top:30px">
+
+      <a href="portfolio.html" class="button button-outline">
+        Explore Portfolio ↗
+      </a>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FAQ -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">FREQUENTLY ASKED QUESTIONS</span>
+
+      <h2>
+        Questions About Working
+        <span class="gradient">With Veltrix SEO?</span>
+      </h2>
+
+      <p>
+        Find answers about our SEO services and approach.
+      </p>
+
+    </div>
+
+
+    <div class="faq reveal">
+
+      <details>
+        <summary>What services does Veltrix SEO provide?</summary>
+        <p>
+          We provide website SEO audits, on-page SEO,
+          off-page SEO, technical SEO, keyword research,
+          link building, local SEO, GEO, AEO and social
+          media marketing.
+        </p>
+      </details>
+
+      <details>
+        <summary>Can I choose only one SEO service?</summary>
+        <p>
+          Yes. You can choose an individual SEO service
+          or combine multiple services according to
+          your business requirements.
+        </p>
+      </details>
+
+      <details>
+        <summary>How long does SEO take to show progress?</summary>
+        <p>
+          SEO is an ongoing process. Results depend on
+          your website condition, competition, industry
+          and optimisation work. Specific rankings
+          or timelines cannot be guaranteed.
+        </p>
+      </details>
+
+      <details>
+        <summary>Do you provide website SEO audits?</summary>
+        <p>
+          Yes. A website audit helps identify technical
+          problems, on-page gaps, keyword opportunities
+          and other areas that need improvement.
+        </p>
+      </details>
+
+      <details>
+        <summary>What are GEO and AEO?</summary>
+        <p>
+          GEO focuses on making content understandable
+          for generative search experiences. AEO focuses
+          on structuring clear answers for answer-led
+          search experiences.
+        </p>
+      </details>
+
+      <details>
+        <summary>How can I start working with Veltrix SEO?</summary>
+        <p>
+          Visit our contact page and share your website,
+          business goals and the services you need.
+          We can discuss the right next steps.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<!-- FINAL CTA -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="cta-box reveal">
+
+      <span class="section-label">
+        LET'S BUILD SOMETHING BETTER
+      </span>
+
+      <h2>
+        Ready To Strengthen
+        Your <span class="gradient">Digital Presence?</span>
+      </h2>
+
+      <p>
+        Tell us about your business, your challenges
+        and what you want to achieve. Let's explore
+        the right SEO direction for your next stage.
+      </p>
+
+      <div class="cta-buttons">
+
+        <a href="contact.html" class="button">
+          Discuss Your Project ↗
+        </a>
+
+        <a href="mailto:veltrixseo@gmail.com" class="button button-outline">
+          Email Veltrix SEO
+        </a>
+
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="logo" href="index.html">Veltrix <span>SEO</span></a>
-        <p>Smarter SEO and social media marketing for businesses that want to build a stronger digital presence.</p>
-        <a href="mailto:veltrixseo@gmail.com">veltrixseo@gmail.com</a>
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-about">
+
+        <a href="index.html" class="logo">
+          Veltrix <span>SEO.</span>
+        </a>
+
+        <p>
+          Helping businesses build stronger search
+          visibility and meaningful social media
+          presence through focused digital strategies.
+        </p>
+
+        <a class="footer-email" href="mailto:veltrixseo@gmail.com">
+          veltrixseo@gmail.com
+        </a>
+
       </div>
+
+
       <div>
+
         <h3>Explore</h3>
-        <div class="footlinks">
+
+        <div class="footer-links">
+
           <a href="index.html">Home</a>
           <a href="about.html">About Us</a>
           <a href="portfolio.html">Portfolio</a>
           <a href="pricing.html">Pricing</a>
           <a href="contact.html">Contact</a>
+
         </div>
+
       </div>
+
+
       <div>
+
         <h3>Our Services</h3>
-        <div class="footlinks">
+
+        <div class="footer-links">
+
           <a href="seo-services.html">SEO Services</a>
           <a href="social-media.html">Social Media Marketing</a>
-          <a href="contact.html">Discuss a Project</a>
+          <a href="seo-services.html">Technical SEO</a>
+          <a href="seo-services.html">Local SEO</a>
+          <a href="contact.html">Start a Project</a>
+
         </div>
+
       </div>
+
     </div>
-    <div class="copy">
-      © 2026 Veltrix SEO. All rights reserved.
+
+
+    <div class="footer-bottom">
+
+      <span>
+        © <span id="year"></span> Veltrix SEO. All rights reserved.
+      </span>
+
+      <span>
+        Smarter Search. Stronger Growth.
+      </span>
+
     </div>
+
   </div>
+
 </footer>
+
+
+<!-- JAVASCRIPT ANIMATIONS -->
+
+<script>
+
+// MOBILE NAVIGATION
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+  navLinks.classList.toggle("active");
+
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+
+});
+
+
+// CLOSE MOBILE MENU AFTER CLICK
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+  link.addEventListener("click", function() {
+
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+
+  });
+
+});
+
+
+// AUTOMATIC COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+// SCROLL REVEAL ANIMATION
+
+const revealObserver = new IntersectionObserver(
+
+  function(entries, observer) {
+
+    entries.forEach(function(entry) {
+
+      if(entry.isIntersecting) {
+
+        entry.target.classList.add("show");
+
+        observer.unobserve(entry.target);
+
+      }
+
+    });
+
+  },
+
+  {
+    threshold: 0.12
+  }
+
+);
+
+
+document.querySelectorAll(".reveal:not(.show)").forEach(function(element) {
+
+  revealObserver.observe(element);
+
+});
+
+</script>
 
 </body>
 </html>
