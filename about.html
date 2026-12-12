@@ -4,835 +4,2236 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover Veltrix SEO, our approach, values and commitment to helping businesses build stronger digital visibility through SEO and social media marketing.">
-<title>About Us | Veltrix SEO</title>
+
+<title>About Veltrix SEO | Our Story, Mission & Approach</title>
+
+<meta name="description" content="Get to know Veltrix SEO. Discover our approach to SEO, digital marketing, social media, business growth and building a stronger online presence.">
+
+<meta name="theme-color" content="#080d19">
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <style>
-.about-page {
-  --ap-purple:#7052ed;
-  --ap-pink:#e45bbd;
-  --ap-dark:#19152e;
-  --ap-muted:#77748a;
-  overflow:hidden;
-  font-family:Inter,sans-serif;
+
+/* =========================================
+   VELTRIX SEO - ABOUT US PAGE
+   Premium Dark Theme
+========================================= */
+
+:root {
+  --bg: #080d19;
+  --bg2: #0d1728;
+  --card: #111e32;
+  --white: #f5f8ff;
+  --muted: #9aaac0;
+  --blue: #718cff;
+  --cyan: #5bd9e7;
+  --green: #83e9c2;
+  --border: rgba(170,195,235,.14);
+  --max: 1200px;
 }
-.about-page * {box-sizing:border-box}
-.about-page .ap-wrap {width:min(1160px,90%);margin:auto}
-.about-page .ap-section {padding:100px 0;position:relative}
-.about-page .ap-soft {background:#f8f6ff}
-.about-page .ap-dark-section {
-  background:linear-gradient(135deg,#17132c,#292052,#17132c);
-  color:white;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
-.about-page .ap-center {text-align:center}
-.about-page .ap-tag {
-  display:inline-flex;
-  align-items:center;
-  gap:8px;
-  padding:9px 15px;
-  border-radius:50px;
-  background:#f0eaff;
-  color:#7052ed;
-  font-size:11px;
-  font-weight:800;
-  letter-spacing:1.5px;
+
+html {
+  scroll-behavior: smooth;
 }
-.about-page h1,.about-page h2,.about-page h3 {line-height:1.15}
-.about-page h1 {
-  font-size:clamp(42px,6vw,76px);
-  letter-spacing:-3px;
-  font-weight:900;
-  margin:24px 0;
+
+body {
+  background: var(--bg);
+  color: var(--white);
+  font-family: 'DM Sans', sans-serif;
+  line-height: 1.7;
+  overflow-x: hidden;
 }
-.about-page h1 span,.about-page .ap-gradient {
-  background:linear-gradient(100deg,#7052ed,#df62bd,#ff8acb);
-  -webkit-background-clip:text;
-  background-clip:text;
-  color:transparent;
+
+a {
+  text-decoration: none;
+  color: inherit;
 }
-.about-page h2 {
-  font-size:clamp(30px,4vw,47px);
-  letter-spacing:-1.6px;
-  margin:18px 0;
-  font-weight:850;
+
+button {
+  font-family: inherit;
 }
-.about-page h3 {font-size:19px;margin:15px 0 10px}
-.about-page p {
-  color:var(--ap-muted);
-  line-height:1.85;
-  font-size:15px;
+
+h1,h2,h3,h4 {
+  font-family: 'Manrope',sans-serif;
 }
-.about-page .ap-dark-section p {color:#d0cbe4}
-.about-page .ap-lead {font-size:18px;max-width:690px}
-.about-page .ap-center .ap-lead {margin:0 auto}
-.about-page .ap-hero {
-  min-height:650px;
-  display:flex;
-  align-items:center;
-  position:relative;
-  padding:95px 0;
+
+.container {
+  width: min(var(--max),calc(100% - 48px));
+  margin: auto;
+}
+
+.gradient {
+  background: linear-gradient(110deg,#8198ff,#59dce5,#91edc8);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  pointer-events: none;
   background:
-    radial-gradient(circle at 85% 25%,rgba(226,91,189,.16),transparent 28%),
-    radial-gradient(circle at 10% 85%,rgba(112,82,237,.13),transparent 30%),
-    linear-gradient(135deg,#fff,#f9f6ff);
+    radial-gradient(ellipse at 85% 8%,rgba(83,110,255,.15),transparent 35%),
+    radial-gradient(ellipse at 5% 60%,rgba(43,189,205,.07),transparent 35%),
+    #080d19;
 }
-.about-page .ap-hero-grid {
-  display:grid;
-  grid-template-columns:1.15fr .85fr;
-  gap:55px;
-  align-items:center;
+
+.background-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: .16;
+  background-image:
+    linear-gradient(rgba(180,205,245,.07) 1px,transparent 1px),
+    linear-gradient(90deg,rgba(180,205,245,.07) 1px,transparent 1px);
+  background-size: 60px 60px;
+  mask-image: linear-gradient(to bottom,black,transparent);
 }
-.about-page .ap-hero-copy {position:relative;z-index:2}
-.about-page .ap-buttons {
-  display:flex;
-  flex-wrap:wrap;
-  gap:14px;
-  margin-top:30px;
+
+/* NAVIGATION */
+
+header {
+  height: 82px;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(8,13,25,.88);
+  backdrop-filter: blur(20px);
+  border-bottom: 1px solid var(--border);
 }
-.about-page .ap-btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  padding:15px 23px;
-  border-radius:12px;
-  text-decoration:none;
-  font-weight:750;
-  color:white;
-  background:linear-gradient(110deg,#7052ed,#d45fc2);
-  box-shadow:0 10px 30px #7955e540;
-  transition:.3s;
+
+.navbar {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
 }
-.about-page .ap-btn:hover {
-  transform:translateY(-5px);
-  box-shadow:0 16px 35px #7955e566;
+
+.logo {
+  font: 800 25px 'Manrope',sans-serif;
+  letter-spacing: -1.5px;
 }
-.about-page .ap-btn-light {
-  color:#7052ed;
-  background:white;
-  border:1px solid #e9e2fa;
-  box-shadow:none;
+
+.logo span {
+  color: var(--cyan);
 }
-.about-page .ap-visual {
-  min-height:390px;
-  display:grid;
-  place-items:center;
-  position:relative;
-  perspective:1000px;
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 27px;
 }
-.about-page .ap-orbit {
-  width:310px;
-  height:310px;
-  border:1px solid #bba8ff;
-  border-radius:50%;
-  position:absolute;
-  animation:apSpin 16s linear infinite;
+
+.nav-links a {
+  color: #b9c6d9;
+  font-size: 13px;
+  transition: .3s;
 }
-.about-page .ap-orbit:before,.about-page .ap-orbit:after {
-  content:"";
-  position:absolute;
-  width:17px;height:17px;
-  border-radius:50%;
-  background:#e45bbd;
-  box-shadow:0 0 25px #e45bbd;
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: var(--cyan);
 }
-.about-page .ap-orbit:before {top:35px;left:30px}
-.about-page .ap-orbit:after {bottom:30px;right:20px;background:#7052ed}
-.about-page .ap-orbit-two {
-  width:245px;height:245px;
-  border:1px dashed #d6c7ff;
-  animation:apSpin 12s linear infinite reverse;
+
+.nav-button,
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background: linear-gradient(110deg,#718cff,#54d7e4);
+  color: #07101c;
+  font-weight: 800;
+  font-size: 13px;
+  transition: .3s;
+  border: none;
 }
-.about-page .ap-core {
-  width:175px;height:175px;
-  border-radius:38px;
-  display:grid;
-  place-items:center;
-  text-align:center;
-  color:white;
-  font-size:28px;
-  font-weight:900;
-  background:linear-gradient(145deg,#7052ed,#d85ebf);
-  box-shadow:0 25px 65px #7052ed66;
-  transform:rotate(-8deg);
-  animation:apFloat 4s ease-in-out infinite;
+
+.nav-button:hover,
+.button:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 35px rgba(84,180,225,.24);
 }
-.about-page .ap-core span {font-size:13px;display:block;letter-spacing:2px}
-.about-page .ap-float-card {
-  position:absolute;
-  padding:15px 18px;
-  border-radius:15px;
-  background:white;
-  box-shadow:0 15px 40px #3c28651a;
-  font-size:13px;
-  font-weight:800;
-  animation:apFloat 4s ease-in-out infinite;
+
+.button-outline {
+  background: rgba(255,255,255,.035);
+  border: 1px solid var(--border);
+  color: white;
 }
-.about-page .ap-float-one {top:30px;right:0}
-.about-page .ap-float-two {bottom:25px;left:0;animation-delay:1s}
-.about-page .ap-grid {
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:23px;
-  margin-top:45px;
+
+.menu-toggle {
+  display: none;
+  padding: 9px 12px;
+  border: 1px solid var(--border);
+  background: var(--card);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
 }
-.about-page .ap-card {
-  position:relative;
-  padding:30px;
-  border-radius:22px;
-  background:white;
-  border:1px solid #eee9fa;
-  box-shadow:0 10px 35px #3b28600a;
-  overflow:hidden;
-  transform-style:preserve-3d;
-  transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .45s;
+
+/* HERO */
+
+.about-hero {
+  position: relative;
+  padding: 105px 0 90px;
+  overflow: hidden;
+  isolation: isolate;
 }
-.about-page .ap-card:before {
-  content:"";
-  position:absolute;
-  inset:-1px;
-  border-radius:inherit;
-  padding:1px;
-  background:linear-gradient(130deg,#ff61c8,#8b6aff,#ff61c8);
-  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
-  -webkit-mask-composite:xor;
-  mask-composite:exclude;
-  opacity:0;
-  transition:opacity .4s;
-  pointer-events:none;
+
+.hero-layout {
+  display: grid;
+  grid-template-columns: 1.05fr .95fr;
+  align-items: center;
+  gap: 55px;
 }
-.about-page .ap-card:hover {
-  transform:perspective(900px) translateY(-12px) rotateX(5deg) rotateY(-3deg);
-  box-shadow:0 25px 55px #7955e52b,0 0 22px #df62bd24;
-  border-color:transparent;
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: #a9dce9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
 }
-.about-page .ap-card:hover:before {opacity:1}
-.about-page .ap-icon {
-  width:58px;height:58px;
-  display:grid;place-items:center;
-  border-radius:17px;
-  background:linear-gradient(135deg,#eee8ff,#ffe8f7);
-  font-size:25px;
-  transition:.4s;
+
+.live-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--green);
+  border-radius: 50%;
+  box-shadow: 0 0 15px var(--green);
+  animation: blink 2s infinite;
 }
-.about-page .ap-card:hover .ap-icon {
-  transform:translateZ(30px) rotate(-10deg) scale(1.12);
+
+.hero-copy h1 {
+  font-size: clamp(48px,6vw,76px);
+  line-height: 1.08;
+  letter-spacing: -4px;
+  margin: 25px 0;
 }
-.about-page .ap-card p {margin-bottom:0}
-.about-page .ap-story {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  align-items:center;
-  gap:65px;
+
+.hero-copy p {
+  color: #aab8cc;
+  font-size: 15px;
+  max-width: 570px;
+  line-height: 1.95;
 }
-.about-page .ap-story-art {
-  min-height:390px;
-  border-radius:30px;
-  padding:40px;
-  display:flex;
-  flex-direction:column;
-  justify-content:center;
+
+.hero-buttons {
+  display: flex;
+  gap: 13px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.hero-small {
+  margin-top: 25px;
+  font-size: 12px;
+  color: #91a2b9;
+}
+
+.hero-small span {
+  color: var(--green);
+  margin-right: 8px;
+}
+
+/* HERO VISUAL */
+
+.hero-art {
+  min-height: 450px;
+  position: relative;
+  display: grid;
+  place-items: center;
+}
+
+.art-glow {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border-radius: 50%;
+  background: radial-gradient(circle,rgba(91,140,255,.3),rgba(59,206,220,.07),transparent 70%);
+  animation: breathe 6s ease-in-out infinite;
+}
+
+.art-ring {
+  position: absolute;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(115,180,235,.19);
+  border-radius: 50%;
+  animation: spin 28s linear infinite;
+}
+
+.art-ring::before,
+.art-ring::after {
+  content: "";
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--cyan);
+  box-shadow: 0 0 18px var(--cyan);
+}
+
+.art-ring::before {
+  top: 35px;
+  left: 75px;
+}
+
+.art-ring::after {
+  bottom: 55px;
+  right: 25px;
+  background: var(--green);
+  box-shadow: 0 0 18px var(--green);
+}
+
+.brand-orbit {
+  width: 275px;
+  height: 275px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  position: relative;
+  z-index: 2;
   background:
-    radial-gradient(circle at 80% 20%,#e978d3aa,transparent 35%),
-    linear-gradient(145deg,#21183f,#5940a4);
-  color:white;
-  position:relative;
-  overflow:hidden;
-  box-shadow:0 25px 65px #7052ed33;
+    radial-gradient(circle at 35% 25%,rgba(116,150,255,.3),transparent 50%),
+    linear-gradient(145deg,#172d4a,#0b172a);
+  border: 1px solid rgba(160,205,245,.25);
+  box-shadow:
+    0 25px 80px rgba(0,0,0,.4),
+    inset 0 0 40px rgba(94,158,255,.1);
+  animation: float 6s ease-in-out infinite;
 }
-.about-page .ap-story-art:after {
-  content:"✦";
-  position:absolute;
-  font-size:230px;
-  color:#ffffff12;
-  right:15px;bottom:-70px;
-  animation:apSpin 30s linear infinite;
+
+.brand-inner {
+  text-align: center;
 }
-.about-page .ap-story-art h3 {font-size:35px;max-width:340px}
-.about-page .ap-story-art p {color:#e1d8ff;max-width:320px}
-.about-page .ap-values {grid-template-columns:repeat(3,1fr)}
-.about-page .ap-number {
-  font-size:12px;
-  font-weight:900;
-  color:#9a82f4;
-  letter-spacing:2px;
+
+.brand-symbol {
+  font: 800 76px 'Manrope',sans-serif;
+  letter-spacing: -10px;
+  background: linear-gradient(135deg,#91a9ff,#5bd9e7,#9ae9c7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
 }
-.about-page .ap-split {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:55px;
-  align-items:center;
+
+.brand-inner h3 {
+  font-size: 17px;
+  letter-spacing: 2px;
 }
-.about-page .ap-list {
-  list-style:none;
-  padding:0;
-  margin:25px 0;
+
+.brand-inner p {
+  color: #91a7c1;
+  font-size: 9px;
+  letter-spacing: 3px;
+  margin-top: 5px;
 }
-.about-page .ap-list li {
-  display:flex;
-  gap:12px;
-  align-items:flex-start;
-  margin:15px 0;
-  color:#55516c;
-  line-height:1.6;
+
+.art-tag {
+  position: absolute;
+  z-index: 4;
+  background: #142640;
+  border: 1px solid var(--border);
+  border-radius: 9px;
+  padding: 12px 16px;
+  font-size: 11px;
+  box-shadow: 0 15px 35px #0005;
+  animation: float 5s ease-in-out infinite;
 }
-.about-page .ap-list li:before {
-  content:"✓";
-  flex-shrink:0;
-  width:25px;height:25px;
-  border-radius:50%;
-  display:grid;place-items:center;
-  background:#eee8ff;color:#7052ed;
-  font-weight:900;
+
+.tag-a {
+  top: 50px;
+  right: -2px;
 }
-.about-page .ap-feature-panel {
-  padding:38px;
-  border-radius:25px;
-  background:linear-gradient(145deg,#21183f,#4d368f);
-  color:white;
-  box-shadow:0 20px 55px #39216b30;
+
+.tag-b {
+  bottom: 65px;
+  left: -4px;
+  animation-delay: -2s;
 }
-.about-page .ap-feature-panel h3 {font-size:26px}
-.about-page .ap-feature-panel p {color:#ded7f6}
-.about-page .ap-feature-panel .ap-list li {color:#f4efff}
-.about-page .ap-feature-panel .ap-list li:before {background:#ffffff20;color:white}
-.about-page .ap-timeline {
-  max-width:850px;
-  margin:55px auto 0;
-  position:relative;
+
+.tag-c {
+  bottom: 15px;
+  right: 25px;
+  animation-delay: -3s;
 }
-.about-page .ap-timeline:before {
-  content:"";
-  position:absolute;
-  left:27px;top:15px;bottom:15px;
-  width:2px;
-  background:linear-gradient(#7052ed,#e45bbd);
+
+/* COMMON */
+
+.section {
+  padding: 100px 0;
+  position: relative;
 }
-.about-page .ap-step {
-  position:relative;
-  padding:0 0 35px 80px;
+
+.section-dark {
+  background: linear-gradient(180deg,rgba(18,31,50,.65),rgba(10,18,31,.35));
+  border-top: 1px solid rgba(180,205,245,.07);
+  border-bottom: 1px solid rgba(180,205,245,.07);
 }
-.about-page .ap-step:last-child {padding-bottom:0}
-.about-page .ap-step-num {
-  position:absolute;
-  left:0;top:0;
-  width:56px;height:56px;
-  display:grid;place-items:center;
-  border-radius:18px;
-  background:linear-gradient(135deg,#7052ed,#dc62bd);
-  color:white;font-weight:900;
-  box-shadow:0 8px 25px #7052ed44;
-  z-index:1;
+
+.section-heading {
+  max-width: 720px;
+  margin: 0 auto 50px;
+  text-align: center;
 }
-.about-page .ap-step h3 {margin-top:4px}
-.about-page .ap-step p {max-width:650px}
-.about-page .ap-commit-grid {
-  display:grid;
-  grid-template-columns:repeat(2,1fr);
-  gap:20px;
-  margin-top:40px;
+
+.section-label {
+  display: inline-block;
+  color: #8fdce9;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
 }
-.about-page .ap-commit {
-  padding:24px;
-  border-radius:18px;
-  border:1px solid #ffffff24;
-  background:#ffffff0b;
-  transition:.35s;
+
+.section-heading h2 {
+  font-size: clamp(32px,4vw,48px);
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin-bottom: 16px;
 }
-.about-page .ap-commit:hover {
-  background:#ffffff16;
-  transform:translateY(-7px);
-  box-shadow:0 15px 35px #0003;
+
+.section-heading p {
+  color: var(--muted);
+  font-size: 14px;
 }
-.about-page details {
-  background:white;
-  padding:23px 25px;
-  border-radius:16px;
-  margin:14px 0;
-  border:1px solid #eee8fa;
-  box-shadow:0 8px 25px #3b28600a;
+
+/* OUR STORY */
+
+.story-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 75px;
+  align-items: center;
 }
-.about-page summary {
-  cursor:pointer;
-  font-weight:750;
-  color:#25203b;
-  line-height:1.5;
-}
-.about-page details p {margin-bottom:0}
-.about-page .ap-cta {
-  padding:75px 35px;
-  border-radius:30px;
-  text-align:center;
-  color:white;
+
+.story-visual {
+  min-height: 390px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  position: relative;
+  overflow: hidden;
   background:
-    radial-gradient(circle at 10% 10%,#e45bbd77,transparent 35%),
-    radial-gradient(circle at 90% 90%,#7052ed88,transparent 35%),
-    linear-gradient(120deg,#21183f,#4b328c);
-  box-shadow:0 25px 65px #7052ed2b;
-  position:relative;
-  overflow:hidden;
+    radial-gradient(circle at 50% 35%,rgba(88,137,255,.25),transparent 45%),
+    linear-gradient(145deg,#152944,#0d182a);
+  display: grid;
+  place-items: center;
 }
-.about-page .ap-cta h2 {max-width:750px;margin:20px auto;color:white}
-.about-page .ap-cta p {max-width:650px;margin:0 auto;color:#e4ddfa}
-.about-page .ap-cta .ap-btn-light {background:white}
-.about-page .ap-reveal {
-  opacity:0;
-  transform:translateY(35px);
-  transition:opacity .8s ease,transform .8s cubic-bezier(.2,.8,.2,1);
+
+.story-visual::before {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border: 1px solid rgba(112,195,224,.2);
+  border-radius: 50%;
+  animation: spin 25s linear infinite;
 }
-.about-page .ap-reveal.ap-visible {
-  opacity:1;
-  transform:translateY(0);
+
+.story-visual::after {
+  content: "";
+  position: absolute;
+  width: 190px;
+  height: 190px;
+  border: 1px dashed rgba(112,195,224,.23);
+  border-radius: 50%;
+  animation: spin 20s linear infinite reverse;
 }
-.about-page .ap-delay-1 {transition-delay:.12s}
-.about-page .ap-delay-2 {transition-delay:.24s}
-.about-page .ap-delay-3 {transition-delay:.36s}
-@keyframes apSpin {to{transform:rotate(360deg)}}
-@keyframes apFloat {
-  0%,100%{translate:0 0}
-  50%{translate:0 -15px}
+
+.story-core {
+  position: relative;
+  z-index: 2;
+  text-align: center;
 }
-@media(max-width:850px) {
-  .about-page .ap-hero-grid,.about-page .ap-story,.about-page .ap-split {
-    grid-template-columns:1fr;
+
+.story-core strong {
+  display: block;
+  font: 800 57px 'Manrope';
+  letter-spacing: -4px;
+  background: linear-gradient(135deg,#91a9ff,#5bd9e7);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.story-core span {
+  color: #a8bdd4;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.story-float {
+  position: absolute;
+  z-index: 3;
+  padding: 10px 14px;
+  background: #142640;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: #d8e5f4;
+  font-size: 11px;
+}
+
+.story-float.one {
+  top: 30px;
+  left: 20px;
+}
+
+.story-float.two {
+  right: 18px;
+  bottom: 30px;
+}
+
+.story-content h2 {
+  font-size: 40px;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin-bottom: 22px;
+}
+
+.story-content p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.story-quote {
+  margin-top: 24px;
+  padding: 17px 20px;
+  border-left: 2px solid var(--cyan);
+  background: rgba(91,217,231,.055);
+  color: #d9e8f5;
+  font: 600 14px 'Manrope';
+}
+
+/* PHILOSOPHY */
+
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 18px;
+}
+
+.philosophy-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  background: linear-gradient(145deg,#14243a,#0d192b);
+  border-radius: 13px;
+  position: relative;
+  overflow: hidden;
+  transition: .35s;
+}
+
+.philosophy-card:hover {
+  transform: translateY(-8px);
+  border-color: rgba(91,217,231,.5);
+}
+
+.philosophy-card .number {
+  font: 800 42px 'Manrope';
+  color: rgba(126,157,255,.32);
+}
+
+.philosophy-card .icon {
+  display: grid;
+  place-items: center;
+  width: 45px;
+  height: 45px;
+  border-radius: 10px;
+  background: rgba(108,144,255,.12);
+  color: var(--cyan);
+  font-size: 22px;
+  margin: 15px 0;
+}
+
+.philosophy-card h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.philosophy-card p {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+/* MISSION VISION */
+
+.direction-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 17px;
+}
+
+.direction-card {
+  padding: 30px;
+  border: 1px solid var(--border);
+  background: rgba(19,34,55,.72);
+  border-radius: 13px;
+  transition: .3s;
+}
+
+.direction-card:hover {
+  border-color: var(--cyan);
+  transform: translateY(-5px);
+}
+
+.direction-icon {
+  font-size: 26px;
+  margin-bottom: 18px;
+}
+
+.direction-card h3 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.direction-card p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* VALUES */
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 16px;
+}
+
+.value-card {
+  padding: 25px;
+  background: rgba(18,33,54,.7);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  transition: .3s;
+}
+
+.value-card:hover {
+  transform: translateY(-5px);
+  border-color: rgba(91,217,231,.5);
+}
+
+.value-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 17px;
+}
+
+.value-top span:first-child {
+  font: 800 25px 'Manrope';
+  color: var(--blue);
+}
+
+.value-top span:last-child {
+  color: var(--cyan);
+  font-size: 20px;
+}
+
+.value-card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.value-card p {
+  color: var(--muted);
+  font-size: 12px;
+}
+
+/* EXPERTISE */
+
+.expertise-layout {
+  display: grid;
+  grid-template-columns: .9fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.expertise-copy h2 {
+  font-size: 42px;
+  line-height: 1.2;
+  letter-spacing: -2px;
+  margin-bottom: 18px;
+}
+
+.expertise-copy p {
+  color: var(--muted);
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.expertise-list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 13px;
+}
+
+.expertise-item {
+  display: flex;
+  gap: 11px;
+  align-items: center;
+  padding: 15px;
+  border: 1px solid var(--border);
+  background: #111e32;
+  border-radius: 9px;
+  font-size: 12px;
+  color: #d7e4f5;
+  transition: .3s;
+}
+
+.expertise-item:hover {
+  border-color: var(--cyan);
+  transform: translateX(4px);
+}
+
+.expertise-item span {
+  color: var(--cyan);
+  font-size: 17px;
+}
+
+/* PROCESS */
+
+.process-list {
+  max-width: 900px;
+  margin: auto;
+  position: relative;
+}
+
+.process-list::before {
+  content: "";
+  position: absolute;
+  top: 15px;
+  bottom: 15px;
+  left: 24px;
+  width: 1px;
+  background: linear-gradient(var(--blue),var(--cyan),transparent);
+}
+
+.process-row {
+  display: grid;
+  grid-template-columns: 50px 1fr;
+  gap: 25px;
+  padding-bottom: 32px;
+  position: relative;
+}
+
+.process-dot {
+  width: 49px;
+  height: 49px;
+  display: grid;
+  place-items: center;
+  border: 1px solid rgba(91,217,231,.4);
+  background: #10243b;
+  color: var(--cyan);
+  border-radius: 50%;
+  font: 800 14px 'Manrope';
+  z-index: 2;
+}
+
+.process-content {
+  padding: 18px 23px;
+  border: 1px solid var(--border);
+  border-radius: 11px;
+  background: rgba(19,34,55,.55);
+  transition: .3s;
+}
+
+.process-content:hover {
+  border-color: var(--cyan);
+  transform: translateX(5px);
+}
+
+.process-content h3 {
+  font-size: 17px;
+  margin-bottom: 7px;
+}
+
+.process-content p {
+  color: var(--muted);
+  font-size: 13px;
+}
+
+/* COMMITMENT */
+
+.commitment-box {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  padding: 43px;
+  border-radius: 16px;
+  border: 1px solid rgba(105,185,235,.25);
+  background:
+    radial-gradient(ellipse at 100% 0,rgba(74,190,213,.13),transparent 45%),
+    #112037;
+  align-items: center;
+}
+
+.commitment-box h2 {
+  font-size: 38px;
+  line-height: 1.2;
+  margin-bottom: 16px;
+}
+
+.commitment-box p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.commitment-points {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.commitment-point {
+  padding: 16px;
+  background: rgba(255,255,255,.035);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.commitment-point strong {
+  display: block;
+  color: #e5f0fc;
+  font-size: 13px;
+  margin-bottom: 5px;
+}
+
+.commitment-point span {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+/* FAQ */
+
+.faq {
+  max-width: 850px;
+  margin: auto;
+}
+
+.faq details {
+  padding: 21px 5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.faq summary {
+  list-style: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  font: 700 15px 'Manrope';
+}
+
+.faq summary::-webkit-details-marker {
+  display: none;
+}
+
+.faq summary::after {
+  content: "+";
+  color: var(--cyan);
+  font-size: 22px;
+}
+
+.faq details[open] summary::after {
+  content: "−";
+}
+
+.faq details p {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 14px;
+}
+
+/* CTA */
+
+.cta-box {
+  text-align: center;
+  padding: 75px 25px;
+  border-radius: 18px;
+  border: 1px solid rgba(105,185,235,.25);
+  background:
+    radial-gradient(ellipse at 50% 0,rgba(86,139,255,.2),transparent 65%),
+    #112037;
+}
+
+.cta-box h2 {
+  font-size: clamp(32px,4vw,48px);
+  line-height: 1.2;
+  max-width: 760px;
+  margin: 15px auto;
+}
+
+.cta-box p {
+  color: var(--muted);
+  max-width: 610px;
+  margin: 0 auto 25px;
+  font-size: 14px;
+}
+
+.cta-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 13px;
+}
+
+/* FOOTER */
+
+footer {
+  background: #070b14;
+  border-top: 1px solid var(--border);
+  padding: 55px 0 25px;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 35px;
+}
+
+.footer-about p {
+  color: var(--muted);
+  font-size: 13px;
+  max-width: 340px;
+  margin: 16px 0;
+}
+
+footer h3 {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.footer-links {
+  display: grid;
+  gap: 10px;
+}
+
+.footer-links a,
+.footer-email {
+  font-size: 12px;
+  color: #a7b6ca;
+}
+
+.footer-links a:hover,
+.footer-email:hover {
+  color: var(--cyan);
+}
+
+.footer-bottom {
+  padding-top: 20px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #75849a;
+  font-size: 11px;
+}
+
+/* SCROLL REVEAL */
+
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .75s ease,transform .75s ease;
+}
+
+.reveal.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.delay-1 { transition-delay: .12s; }
+.delay-2 { transition-delay: .23s; }
+
+/* KEYFRAMES */
+
+@keyframes blink {
+  50% { box-shadow: 0 0 0 9px rgba(131,233,194,0); }
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-13px); }
+}
+
+@keyframes breathe {
+  0%,100% { transform: scale(1); opacity: .75; }
+  50% { transform: scale(1.12); opacity: 1; }
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* RESPONSIVE */
+
+@media(max-width:950px) {
+
+  .nav-links { gap: 14px; }
+
+  .nav-links a { font-size: 11px; }
+
+  .hero-layout { gap: 20px; }
+
+  .philosophy-grid,
+  .direction-grid,
+  .values-grid {
+    grid-template-columns: repeat(2,1fr);
   }
-  .about-page .ap-hero {padding:75px 0}
-  .about-page .ap-grid {grid-template-columns:repeat(2,1fr)}
-  .about-page .ap-visual {min-height:360px}
+
 }
-@media(max-width:560px) {
-  .about-page .ap-section {padding:70px 0}
-  .about-page .ap-grid,.about-page .ap-commit-grid {grid-template-columns:1fr}
-  .about-page h1 {letter-spacing:-2px}
-  .about-page .ap-card {padding:25px}
-  .about-page .ap-orbit {width:255px;height:255px}
-  .about-page .ap-orbit-two {width:205px;height:205px}
-  .about-page .ap-core {width:145px;height:145px;font-size:24px}
-  .about-page .ap-visual {min-height:315px}
-  .about-page .ap-float-one {right:0}
-  .about-page .ap-float-two {left:0}
-  .about-page .ap-story-art {min-height:310px;padding:28px}
-  .about-page .ap-feature-panel {padding:27px}
-  .about-page .ap-cta {padding:55px 22px}
-  .about-page .ap-buttons .ap-btn {width:100%}
+
+@media(max-width:700px) {
+
+  .container {
+    width: calc(100% - 34px);
+  }
+
+  header { height: 70px; }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-button { display: none; }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 69px;
+    left: 0;
+    right: 0;
+    padding: 15px 25px;
+    background: #0c1525;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .nav-links a {
+    padding: 12px 0;
+    font-size: 14px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .about-hero {
+    padding: 75px 0 55px;
+  }
+
+  .hero-layout,
+  .story-layout,
+  .expertise-layout,
+  .commitment-box {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy h1 {
+    font-size: clamp(45px,12vw,65px);
+    letter-spacing: -2.8px;
+  }
+
+  .hero-copy p {
+    font-size: 14px;
+  }
+
+  .hero-art {
+    min-height: 370px;
+    margin-top: 15px;
+  }
+
+  .brand-orbit {
+    width: 230px;
+    height: 230px;
+  }
+
+  .brand-symbol {
+    font-size: 64px;
+  }
+
+  .art-ring {
+    width: 310px;
+    height: 310px;
+  }
+
+  .art-glow {
+    width: 300px;
+    height: 300px;
+  }
+
+  .tag-a { right: 0; }
+  .tag-b { left: 0; }
+
+  .section {
+    padding: 75px 0;
+  }
+
+  .story-layout,
+  .expertise-layout {
+    gap: 35px;
+  }
+
+  .story-visual {
+    min-height: 310px;
+  }
+
+  .story-content h2,
+  .expertise-copy h2,
+  .commitment-box h2 {
+    font-size: 33px;
+  }
+
+  .philosophy-grid,
+  .direction-grid,
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .expertise-list {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .commitment-box {
+    padding: 27px;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+  }
+
+  .footer-about {
+    grid-column: 1/-1;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+  }
+
 }
-@media(hover:none) {
-  .about-page .ap-card:hover {transform:none}
+
+@media(max-width:390px) {
+
+  .expertise-list,
+  .commitment-points {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-buttons .button {
+    width: 100%;
+  }
+
 }
+
 @media(prefers-reduced-motion:reduce) {
-  .about-page *, .about-page *:before, .about-page *:after {
-    animation:none!important;
-    transition:none!important;
-    scroll-behavior:auto!important;
+
+  *,*::before,*::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
   }
-  .about-page .ap-reveal {opacity:1;transform:none}
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
+
 }
+
 </style>
 </head>
 
 <body>
 
+<!-- HEADER -->
+
 <header>
-  <div class="wrap nav">
-    <a class="logo" href="index.html">Veltrix <span>SEO</span></a>
-    <nav>
+
+  <div class="container navbar">
+
+    <a href="index.html" class="logo">
+      Veltrix <span>SEO.</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks">
+
       <a href="index.html">Home</a>
-      <a href="about.html">About</a>
+      <a href="about.html" class="active">About</a>
       <a href="seo-services.html">SEO Services</a>
       <a href="social-media.html">Social Media</a>
       <a href="portfolio.html">Portfolio</a>
       <a href="pricing.html">Pricing</a>
       <a href="contact.html">Contact</a>
+
     </nav>
-    <a class="cta" href="contact.html">Let's Talk ↗</a>
+
+    <a href="contact.html" class="nav-button">
+      Let's Talk ↗
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      ☰
+    </button>
+
   </div>
+
 </header>
 
-<main class="about-page">
 
-<!-- HERO -->
-<section class="ap-hero">
-  <div class="ap-wrap ap-hero-grid">
-    <div class="ap-hero-copy ap-reveal">
-      <span class="ap-tag">✦ GET TO KNOW VELTRIX SEO</span>
-      <h1>We Believe In <span>Smarter Digital Growth.</span></h1>
-      <p class="ap-lead">We bring strategy, search and social media together to help businesses build a meaningful online presence. Our focus is simple: understand your goals, do purposeful work and keep improving.</p>
-      <div class="ap-buttons">
-        <a class="ap-btn" href="contact.html">Let's Work Together ↗</a>
-        <a class="ap-btn ap-btn-light" href="#our-story">Discover Our Story ↓</a>
+<main>
+
+<!-- HERO SECTION -->
+
+<section class="about-hero">
+
+  <div class="background-grid"></div>
+
+  <div class="container hero-layout">
+
+    <div class="hero-copy reveal show">
+
+      <div class="eyebrow">
+        <span class="live-dot"></span>
+        GET TO KNOW VELTRIX SEO
       </div>
+
+      <h1>
+        We Believe In
+        <span class="gradient">Smarter</span>
+        Digital Growth.
+      </h1>
+
+      <p>
+        We bring strategy, search and social media together
+        to help businesses build a meaningful online presence.
+        Our focus is simple: understand your goals, do purposeful
+        work and keep improving.
+      </p>
+
+      <div class="hero-buttons">
+
+        <a href="contact.html" class="button">
+          Let's Work Together ↗
+        </a>
+
+        <a href="#our-story" class="button button-outline">
+          Discover Our Story ↓
+        </a>
+
+      </div>
+
+      <div class="hero-small">
+        <span>✦</span>
+        Clear strategy. Meaningful work. Long-term thinking.
+      </div>
+
     </div>
-    <div class="ap-visual ap-reveal ap-delay-2">
-      <div class="ap-orbit"></div>
-      <div class="ap-orbit ap-orbit-two"></div>
-      <div class="ap-core">V<span>VELTRIX SEO</span></div>
-      <div class="ap-float-card ap-float-one">✦ Digital Strategy</div>
-      <div class="ap-float-card ap-float-two">↗ Online Visibility</div>
+
+
+    <!-- BRAND ANIMATION -->
+
+    <div class="hero-art reveal delay-1">
+
+      <div class="art-glow"></div>
+      <div class="art-ring"></div>
+
+      <div class="brand-orbit">
+
+        <div class="brand-inner">
+
+          <div class="brand-symbol">V.</div>
+
+          <h3>VELTRIX SEO</h3>
+
+          <p>SEARCH · STRATEGY · GROWTH</p>
+
+        </div>
+
+      </div>
+
+      <div class="art-tag tag-a">
+        ✦ Digital Strategy
+      </div>
+
+      <div class="art-tag tag-b">
+        ↗ Online Visibility
+      </div>
+
+      <div class="art-tag tag-c">
+        ◈ Better Connections
+      </div>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- INTRO -->
-<section class="ap-section">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">OUR PHILOSOPHY</span>
-    <h2>Digital Marketing Should Have A <span class="ap-gradient">Clear Purpose.</span></h2>
-    <p class="ap-lead">A strong digital presence is built through more than individual campaigns or isolated changes. It takes a clear understanding of your audience, thoughtful planning and consistent execution.</p>
+
+<!-- OUR STORY -->
+
+<section class="section" id="our-story">
+
+  <div class="container story-layout">
+
+    <div class="story-visual reveal">
+
+      <div class="story-float one">
+        ✦ Strategy First
+      </div>
+
+      <div class="story-core">
+        <strong>V.</strong>
+        <span>THINK · PLAN · GROW</span>
+      </div>
+
+      <div class="story-float two">
+        ↗ Digital Possibilities
+      </div>
+
+    </div>
+
+
+    <div class="story-content reveal delay-1">
+
+      <span class="section-label">OUR STORY</span>
+
+      <h2>
+        Thoughtful Strategy.
+        <span class="gradient">Purposeful Digital Work.</span>
+      </h2>
+
+      <p>
+        Building an online presence is more than creating
+        a website or publishing content. It is about helping
+        people discover a business, understand its value
+        and connect with what it offers.
+      </p>
+
+      <p>
+        Veltrix SEO focuses on search engine optimisation
+        and social media marketing to help businesses
+        strengthen their digital presence.
+      </p>
+
+      <p>
+        We believe good marketing begins with listening.
+        Before recommending activities, it is important
+        to understand the business, its audience, its
+        challenges and the outcomes it wants to pursue.
+      </p>
+
+      <p>
+        That understanding guides our work, whether we
+        are reviewing website structure, researching
+        keywords, planning content or developing a
+        link-building strategy.
+      </p>
+
+      <div class="story-quote">
+        "Our goal is not simply to do more digital marketing.
+        It is to make every activity more purposeful."
+      </div>
+
+    </div>
+
   </div>
-  <div class="ap-wrap ap-grid">
-    <article class="ap-card ap-reveal">
-      <div class="ap-icon">⌕</div>
-      <h3>Be Discoverable</h3>
-      <p>Help the right people find your business through useful website content, search optimisation and a well-organised online presence.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <div class="ap-icon">✧</div>
-      <h3>Communicate Clearly</h3>
-      <p>Make your brand message easier to understand through consistent content, meaningful communication and a clear digital identity.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <div class="ap-icon">↗</div>
-      <h3>Keep Improving</h3>
-      <p>Review what is working, recognise opportunities and make informed adjustments as your business and audience evolve.</p>
-    </article>
-  </div>
+
 </section>
 
-<!-- STORY -->
-<section class="ap-section ap-soft" id="our-story">
-  <div class="ap-wrap ap-story">
-    <div class="ap-story-art ap-reveal">
-      <span class="ap-tag">OUR STORY</span>
-      <h3>Thoughtful Strategy. Purposeful Digital Work.</h3>
-      <p>Building an online presence is a journey. We believe every step should have a reason behind it.</p>
+
+<!-- PHILOSOPHY -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">OUR PHILOSOPHY</span>
+
+      <h2>
+        Digital Marketing Should
+        <span class="gradient">Have A Clear Purpose.</span>
+      </h2>
+
+      <p>
+        A strong digital presence is built through
+        understanding, thoughtful planning and
+        consistent execution.
+      </p>
+
     </div>
-    <div class="ap-reveal ap-delay-1">
-      <span class="ap-tag">WHO WE ARE</span>
-      <h2>A Digital Marketing Partner Focused On What Matters.</h2>
-      <p>Veltrix SEO is focused on helping businesses strengthen their digital presence through search engine optimisation and social media marketing.</p>
-      <p>We believe good marketing begins with listening. Before recommending activities, it is important to understand the business, its audience, its challenges and the outcomes it wants to pursue.</p>
-      <p>That understanding guides our work, whether we are reviewing website structure, researching keywords, planning content or developing a link-building strategy.</p>
-      <p>Our approach values clarity over confusion, quality over shortcuts and continuous improvement over one-time activity.</p>
-      <a class="ap-btn" href="contact.html">Start A Conversation ↗</a>
+
+
+    <div class="philosophy-grid">
+
+      <div class="philosophy-card reveal">
+
+        <div class="number">01</div>
+
+        <div class="icon">⌕</div>
+
+        <h3>Be Discoverable</h3>
+
+        <p>
+          Help the right people find your business through
+          useful website content, search optimisation
+          and a well-organised online presence.
+        </p>
+
+      </div>
+
+
+      <div class="philosophy-card reveal delay-1">
+
+        <div class="number">02</div>
+
+        <div class="icon">✧</div>
+
+        <h3>Communicate Clearly</h3>
+
+        <p>
+          Make your brand message easier to understand
+          through consistent content, meaningful
+          communication and a clear digital identity.
+        </p>
+
+      </div>
+
+
+      <div class="philosophy-card reveal delay-2">
+
+        <div class="number">03</div>
+
+        <div class="icon">↗</div>
+
+        <h3>Keep Improving</h3>
+
+        <p>
+          Review what is working, recognise opportunities
+          and make informed adjustments as your business
+          and audience evolve.
+        </p>
+
+      </div>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- MISSION VISION -->
-<section class="ap-section">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">OUR DIRECTION</span>
-    <h2>What Guides Everything We Do</h2>
-    <p class="ap-lead">Our mission and vision reflect the principles behind our work and the kind of digital partnerships we want to build.</p>
+
+<!-- MISSION VISION PURPOSE -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">OUR DIRECTION</span>
+
+      <h2>
+        What Guides
+        <span class="gradient">Everything We Do.</span>
+      </h2>
+
+      <p>
+        Our mission and vision reflect the principles
+        behind our work and the kind of digital
+        partnerships we want to build.
+      </p>
+
+    </div>
+
+
+    <div class="direction-grid">
+
+      <div class="direction-card reveal">
+
+        <div class="direction-icon">🎯</div>
+
+        <h3>Our Mission</h3>
+
+        <p>
+          To help businesses make better use of digital
+          marketing through practical SEO and social media
+          strategies that support discoverability,
+          communication and long-term development.
+        </p>
+
+      </div>
+
+
+      <div class="direction-card reveal delay-1">
+
+        <div class="direction-icon">🔭</div>
+
+        <h3>Our Vision</h3>
+
+        <p>
+          To build a trusted digital marketing brand
+          recognised for thoughtful work, honest
+          communication and a consistent commitment
+          to helping businesses improve their online presence.
+        </p>
+
+      </div>
+
+
+      <div class="direction-card reveal delay-2">
+
+        <div class="direction-icon">💡</div>
+
+        <h3>Our Purpose</h3>
+
+        <p>
+          To make digital marketing easier to understand
+          and more purposeful, giving businesses a
+          clearer direction for their online activities.
+        </p>
+
+      </div>
+
+    </div>
+
   </div>
-  <div class="ap-wrap ap-grid">
-    <article class="ap-card ap-reveal">
-      <div class="ap-icon">🎯</div>
-      <h3>Our Mission</h3>
-      <p>To help businesses make better use of digital marketing through practical SEO and social media strategies that support discoverability, communication and long-term development.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <div class="ap-icon">🔭</div>
-      <h3>Our Vision</h3>
-      <p>To build a trusted digital marketing brand recognised for thoughtful work, honest communication and a consistent commitment to helping businesses improve their online presence.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <div class="ap-icon">💜</div>
-      <h3>Our Purpose</h3>
-      <p>To make digital marketing easier to understand and more purposeful, giving businesses a clearer direction for their online activities.</p>
-    </article>
-  </div>
+
 </section>
 
-<!-- VALUES -->
-<section class="ap-section ap-dark-section">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">OUR CORE VALUES</span>
-    <h2>Principles Behind Every Project</h2>
-    <p class="ap-lead">The quality of our work is shaped by the principles we follow, from the first conversation to ongoing improvements.</p>
+
+<!-- CORE VALUES -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">OUR CORE VALUES</span>
+
+      <h2>
+        Principles Behind
+        <span class="gradient">Every Project.</span>
+      </h2>
+
+      <p>
+        The quality of our work is shaped by the principles
+        we follow, from the first conversation to
+        ongoing improvements.
+      </p>
+
+    </div>
+
+
+    <div class="values-grid">
+
+      <div class="value-card reveal">
+
+        <div class="value-top">
+          <span>01</span>
+          <span>✦</span>
+        </div>
+
+        <h3>Clarity First</h3>
+
+        <p>
+          We believe goals, priorities and expectations
+          should be understood before work begins.
+        </p>
+
+      </div>
+
+
+      <div class="value-card reveal delay-1">
+
+        <div class="value-top">
+          <span>02</span>
+          <span>◇</span>
+        </div>
+
+        <h3>Quality Matters</h3>
+
+        <p>
+          We focus on relevant, useful and carefully
+          considered work instead of shortcuts.
+        </p>
+
+      </div>
+
+
+      <div class="value-card reveal delay-2">
+
+        <div class="value-top">
+          <span>03</span>
+          <span>🤝</span>
+        </div>
+
+        <h3>Honest Communication</h3>
+
+        <p>
+          We value realistic expectations, transparent
+          discussions and clear project updates.
+        </p>
+
+      </div>
+
+
+      <div class="value-card reveal">
+
+        <div class="value-top">
+          <span>04</span>
+          <span>⌕</span>
+        </div>
+
+        <h3>Research-Led Thinking</h3>
+
+        <p>
+          We use research and available information
+          to guide decisions rather than relying on guesswork.
+        </p>
+
+      </div>
+
+
+      <div class="value-card reveal delay-1">
+
+        <div class="value-top">
+          <span>05</span>
+          <span>⟳</span>
+        </div>
+
+        <h3>Consistent Effort</h3>
+
+        <p>
+          Meaningful digital progress requires
+          organised work, regular reviews and patience.
+        </p>
+
+      </div>
+
+
+      <div class="value-card reveal delay-2">
+
+        <div class="value-top">
+          <span>06</span>
+          <span>🌱</span>
+        </div>
+
+        <h3>Long-Term Thinking</h3>
+
+        <p>
+          We aim to understand the bigger picture
+          and make recommendations that support
+          sustainable development.
+        </p>
+
+      </div>
+
+    </div>
+
   </div>
-  <div class="ap-wrap ap-grid ap-values">
-    <article class="ap-card ap-reveal">
-      <span class="ap-number">01 / CLARITY</span>
-      <div class="ap-icon">💡</div>
-      <h3>Clarity First</h3>
-      <p>We believe goals, priorities and expectations should be understood before work begins.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <span class="ap-number">02 / QUALITY</span>
-      <div class="ap-icon">✦</div>
-      <h3>Quality Matters</h3>
-      <p>We focus on relevant, useful and carefully considered work instead of shortcuts.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <span class="ap-number">03 / HONESTY</span>
-      <div class="ap-icon">🤝</div>
-      <h3>Honest Communication</h3>
-      <p>We value realistic expectations, transparent discussions and clear project updates.</p>
-    </article>
-    <article class="ap-card ap-reveal">
-      <span class="ap-number">04 / RESEARCH</span>
-      <div class="ap-icon">⌕</div>
-      <h3>Research-Led Thinking</h3>
-      <p>We use research and available information to guide decisions rather than relying on guesswork.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <span class="ap-number">05 / CONSISTENCY</span>
-      <div class="ap-icon">🔄</div>
-      <h3>Consistent Effort</h3>
-      <p>Meaningful digital progress requires organised work, regular reviews and patience.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <span class="ap-number">06 / PARTNERSHIP</span>
-      <div class="ap-icon">🌱</div>
-      <h3>Long-Term Thinking</h3>
-      <p>We aim to understand the bigger picture and make recommendations that support sustainable development.</p>
-    </article>
-  </div>
+
 </section>
 
-<!-- EXPERTISE -->
-<section class="ap-section">
-  <div class="ap-wrap ap-split">
-    <div class="ap-reveal">
-      <span class="ap-tag">OUR EXPERTISE</span>
-      <h2>Two Connected Areas. One Clear Digital Direction.</h2>
-      <p>Search and social media play different roles in how people discover and understand a business. Together, they can support a more consistent digital presence.</p>
-      <ul class="ap-list">
-        <li>Understand your website and search opportunities.</li>
-        <li>Research relevant keywords and audience intent.</li>
-        <li>Improve website content and technical foundations.</li>
-        <li>Plan meaningful social media communication.</li>
-        <li>Review progress and identify improvement opportunities.</li>
-      </ul>
-      <a class="ap-btn" href="seo-services.html">Explore SEO Services ↗</a>
+
+<!-- OUR EXPERTISE -->
+
+<section class="section">
+
+  <div class="container expertise-layout">
+
+    <div class="expertise-copy reveal">
+
+      <span class="section-label">OUR EXPERTISE</span>
+
+      <h2>
+        Two Connected Areas.
+        <span class="gradient">One Clear Digital Direction.</span>
+      </h2>
+
+      <p>
+        Search and social media play different roles in
+        how people discover and understand a business.
+        Together, they can support a more consistent
+        digital presence.
+      </p>
+
+      <p>
+        We focus on understanding your website,
+        researching opportunities and planning
+        digital activities that align with your goals.
+      </p>
+
+      <a href="seo-services.html" class="button" style="margin-top:12px">
+        Explore SEO Services ↗
+      </a>
+
     </div>
-    <div class="ap-feature-panel ap-reveal ap-delay-2">
-      <span class="ap-tag">WHAT WE FOCUS ON</span>
-      <h3>Building A Better Online Presence</h3>
-      <p>Our services are organised around the digital activities that help businesses become easier to discover and communicate more consistently.</p>
-      <ul class="ap-list">
-        <li>On-Page SEO and website optimisation</li>
-        <li>Off-Page SEO and link building</li>
-        <li>Technical SEO and website audits</li>
-        <li>Keyword research and SEO strategy</li>
-        <li>Social media planning and management</li>
-        <li>Content direction and performance reviews</li>
-      </ul>
-      <a class="ap-btn ap-btn-light" href="social-media.html">Explore Social Media ↗</a>
+
+
+    <div class="expertise-list reveal delay-1">
+
+      <div class="expertise-item">
+        <span>⌕</span>
+        Website SEO Audits
+      </div>
+
+      <div class="expertise-item">
+        <span>✧</span>
+        Keyword Research
+      </div>
+
+      <div class="expertise-item">
+        <span>⚙</span>
+        Technical SEO
+      </div>
+
+      <div class="expertise-item">
+        <span>↗</span>
+        On-Page Optimisation
+      </div>
+
+      <div class="expertise-item">
+        <span>◇</span>
+        Off-Page SEO
+      </div>
+
+      <div class="expertise-item">
+        <span>◎</span>
+        Local SEO
+      </div>
+
+      <div class="expertise-item">
+        <span>◈</span>
+        GEO & AEO
+      </div>
+
+      <div class="expertise-item">
+        <span>▤</span>
+        Content Strategy
+      </div>
+
+      <div class="expertise-item">
+        <span>✦</span>
+        Social Media Planning
+      </div>
+
+      <div class="expertise-item">
+        <span>⟳</span>
+        Performance Reviews
+      </div>
+
     </div>
+
   </div>
+
 </section>
 
-<!-- WHY US -->
-<section class="ap-section ap-soft">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">THE VELTRIX APPROACH</span>
-    <h2>Why Work With Veltrix SEO?</h2>
-    <p class="ap-lead">Choosing a digital marketing partner should feel straightforward. You should understand the approach, the work involved and how communication will happen.</p>
+
+<!-- OUR APPROACH -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">THE VELTRIX APPROACH</span>
+
+      <h2>
+        From The First Conversation
+        <span class="gradient">To Continuous Improvement.</span>
+      </h2>
+
+      <p>
+        A structured process helps keep digital projects
+        organised and focused on clear priorities.
+      </p>
+
+    </div>
+
+
+    <div class="process-list">
+
+      <div class="process-row reveal">
+
+        <div class="process-dot">01</div>
+
+        <div class="process-content">
+
+          <h3>Discovery & Understanding</h3>
+
+          <p>
+            We learn about your business, website,
+            audience, current challenges and the
+            objectives you want to pursue.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="process-row reveal delay-1">
+
+        <div class="process-dot">02</div>
+
+        <div class="process-content">
+
+          <h3>Research & Review</h3>
+
+          <p>
+            We examine relevant keywords, website
+            structure, content and other factors
+            that can help identify opportunities.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="process-row reveal">
+
+        <div class="process-dot">03</div>
+
+        <div class="process-content">
+
+          <h3>Strategy & Priorities</h3>
+
+          <p>
+            We organise the findings into a practical
+            plan with clear activities and an agreed direction.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="process-row reveal delay-1">
+
+        <div class="process-dot">04</div>
+
+        <div class="process-content">
+
+          <h3>Execution & Optimisation</h3>
+
+          <p>
+            We work on the agreed activities,
+            paying attention to quality, consistency
+            and the purpose of each task.
+          </p>
+
+        </div>
+
+      </div>
+
+
+      <div class="process-row reveal">
+
+        <div class="process-dot">05</div>
+
+        <div class="process-content">
+
+          <h3>Review & Refinement</h3>
+
+          <p>
+            We review progress, discuss observations
+            and identify useful next steps for
+            ongoing improvement.
+          </p>
+
+        </div>
+
+      </div>
+
+    </div>
+
   </div>
-  <div class="ap-wrap ap-grid">
-    <article class="ap-card ap-reveal">
-      <div class="ap-icon">🎯</div>
-      <h3>Business Understanding</h3>
-      <p>We take time to understand your services, customers and objectives before discussing suitable activities.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <div class="ap-icon">📋</div>
-      <h3>Structured Planning</h3>
-      <p>Clear priorities help organise tasks and make it easier to understand what needs attention first.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <div class="ap-icon">🔍</div>
-      <h3>Attention To Detail</h3>
-      <p>From page content to website structure, we consider the details that contribute to a stronger digital foundation.</p>
-    </article>
-    <article class="ap-card ap-reveal">
-      <div class="ap-icon">💬</div>
-      <h3>Open Communication</h3>
-      <p>We value straightforward conversations and keeping project expectations clear.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-1">
-      <div class="ap-icon">📈</div>
-      <h3>Performance Awareness</h3>
-      <p>We believe reviewing available performance information is an important part of improving digital work.</p>
-    </article>
-    <article class="ap-card ap-reveal ap-delay-2">
-      <div class="ap-icon">🌐</div>
-      <h3>Flexible Thinking</h3>
-      <p>Every business is different, so strategies should reflect its market, audience and specific requirements.</p>
-    </article>
-  </div>
+
 </section>
 
-<!-- PROCESS -->
-<section class="ap-section">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">OUR WORKING PROCESS</span>
-    <h2>From The First Conversation To Continuous Improvement</h2>
-    <p class="ap-lead">A structured process helps keep digital projects organised and focused on clear priorities.</p>
-  </div>
-  <div class="ap-timeline">
-    <div class="ap-step ap-reveal">
-      <div class="ap-step-num">01</div>
-      <h3>Discovery & Understanding</h3>
-      <p>We learn about your business, website, audience, current challenges and the objectives you want to pursue.</p>
-    </div>
-    <div class="ap-step ap-reveal">
-      <div class="ap-step-num">02</div>
-      <h3>Research & Review</h3>
-      <p>We examine relevant keywords, website structure, content and other factors that can help identify opportunities.</p>
-    </div>
-    <div class="ap-step ap-reveal">
-      <div class="ap-step-num">03</div>
-      <h3>Strategy & Priorities</h3>
-      <p>We organise the findings into a practical plan with clear activities and an agreed direction.</p>
-    </div>
-    <div class="ap-step ap-reveal">
-      <div class="ap-step-num">04</div>
-      <h3>Execution & Optimisation</h3>
-      <p>We work on the agreed activities, paying attention to quality, consistency and the purpose of each task.</p>
-    </div>
-    <div class="ap-step ap-reveal">
-      <div class="ap-step-num">05</div>
-      <h3>Review & Refinement</h3>
-      <p>We review progress, discuss observations and identify useful next steps for ongoing improvement.</p>
-    </div>
-  </div>
-</section>
 
 <!-- COMMITMENT -->
-<section class="ap-section ap-dark-section">
-  <div class="ap-wrap ap-split">
-    <div class="ap-reveal">
-      <span class="ap-tag">OUR COMMITMENT</span>
-      <h2>Good Work Begins With <span class="ap-gradient">Good Principles.</span></h2>
-      <p>We want every project to be based on clear expectations and thoughtful decisions. Our commitment is to approach the work responsibly and keep the process understandable.</p>
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="commitment-box reveal">
+
+      <div>
+
+        <span class="section-label">OUR COMMITMENT</span>
+
+        <h2>
+          Good Work Begins With
+          <span class="gradient">Good Principles.</span>
+        </h2>
+
+        <p>
+          We want every project to be based on clear
+          expectations and thoughtful decisions.
+          Our commitment is to approach the work
+          responsibly and keep the process understandable.
+        </p>
+
+      </div>
+
+
+      <div class="commitment-points">
+
+        <div class="commitment-point">
+          <strong>✓ Clear Scope</strong>
+          <span>Understand the work and priorities before moving forward.</span>
+        </div>
+
+        <div class="commitment-point">
+          <strong>✓ Realistic Goals</strong>
+          <span>Set sensible expectations without promising guaranteed rankings.</span>
+        </div>
+
+        <div class="commitment-point">
+          <strong>✓ Quality Focus</strong>
+          <span>Choose useful and relevant activities for the project.</span>
+        </div>
+
+        <div class="commitment-point">
+          <strong>✓ Ongoing Review</strong>
+          <span>Learn from progress and refine the direction when needed.</span>
+        </div>
+
+      </div>
+
     </div>
-    <div class="ap-commit-grid">
-      <div class="ap-commit ap-reveal">
-        <h3>Clear Scope</h3>
-        <p>Understand the work and priorities before moving forward.</p>
-      </div>
-      <div class="ap-commit ap-reveal ap-delay-1">
-        <h3>Realistic Goals</h3>
-        <p>Set sensible expectations without promising guaranteed rankings.</p>
-      </div>
-      <div class="ap-commit ap-reveal ap-delay-2">
-        <h3>Quality Focus</h3>
-        <p>Choose useful and relevant activities for the project.</p>
-      </div>
-      <div class="ap-commit ap-reveal ap-delay-3">
-        <h3>Ongoing Review</h3>
-        <p>Learn from progress and refine the direction when needed.</p>
-      </div>
-    </div>
+
   </div>
+
 </section>
+
 
 <!-- FAQ -->
-<section class="ap-section ap-soft">
-  <div class="ap-wrap ap-center ap-reveal">
-    <span class="ap-tag">HAVE QUESTIONS?</span>
-    <h2>Get To Know Us Better</h2>
-    <p class="ap-lead">A few answers about our approach, services and working relationship.</p>
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">HAVE QUESTIONS?</span>
+
+      <h2>
+        Get To Know Us
+        <span class="gradient">Better.</span>
+      </h2>
+
+      <p>
+        A few answers about our approach, services
+        and working relationship.
+      </p>
+
+    </div>
+
+
+    <div class="faq reveal">
+
+      <details>
+        <summary>What is Veltrix SEO focused on?</summary>
+
+        <p>
+          Veltrix SEO focuses on search engine optimisation
+          and social media marketing to help businesses
+          strengthen their online presence.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Do you work with different types of businesses?</summary>
+
+        <p>
+          We welcome enquiries from different industries
+          and business types. The appropriate services
+          depend on your goals, audience and requirements.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Can I enquire about a single SEO service?</summary>
+
+        <p>
+          Yes. You can discuss individual requirements
+          such as technical SEO, keyword research,
+          on-page optimisation or link building.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Do you provide social media marketing?</summary>
+
+        <p>
+          Yes. Social media support can include content
+          planning, profile management, creative direction
+          and performance review.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>How do I get started?</summary>
+
+        <p>
+          Visit our contact page and share some information
+          about your business, website and goals.
+          We can then discuss the next steps.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Can you guarantee search engine rankings?</summary>
+
+        <p>
+          No responsible SEO provider can guarantee
+          a particular ranking or timeline. Search
+          performance depends on many factors, including
+          competition, website condition and search engine changes.
+        </p>
+      </details>
+
+    </div>
+
   </div>
-  <div class="ap-wrap" style="max-width:850px;margin-top:40px">
-    <details class="ap-reveal">
-      <summary>What is Veltrix SEO focused on?</summary>
-      <p>Veltrix SEO focuses on search engine optimisation and social media marketing to help businesses strengthen their online presence.</p>
-    </details>
-    <details class="ap-reveal">
-      <summary>Do you work with different types of businesses?</summary>
-      <p>We welcome enquiries from different industries and business types. The appropriate services depend on your goals, audience and requirements.</p>
-    </details>
-    <details class="ap-reveal">
-      <summary>Can I enquire about a single SEO service?</summary>
-      <p>Yes. You can discuss individual requirements such as technical SEO, keyword research, on-page optimisation or link building.</p>
-    </details>
-    <details class="ap-reveal">
-      <summary>Do you provide social media marketing?</summary>
-      <p>Yes. Social media support can include content planning, profile management, creative direction and performance review.</p>
-    </details>
-    <details class="ap-reveal">
-      <summary>How do I get started?</summary>
-      <p>Visit our contact page and share some information about your business, website and goals. We can then discuss the next steps.</p>
-    </details>
-    <details class="ap-reveal">
-      <summary>Can you guarantee search engine rankings?</summary>
-      <p>No responsible SEO provider can guarantee a particular ranking or timeline. Search performance depends on many factors, including competition, website condition and search engine changes.</p>
-    </details>
-  </div>
+
 </section>
 
-<!-- CTA -->
-<section class="ap-section">
-  <div class="ap-wrap">
-    <div class="ap-cta ap-reveal">
-      <span class="ap-tag">YOUR NEXT STEP STARTS HERE</span>
-      <h2>Let's Build A Stronger Digital Presence Together.</h2>
-      <p>Have a website to improve, a brand to grow or a digital marketing goal to discuss? Tell us what you are working towards. We'd love to hear about your project.</p>
-      <div class="ap-buttons" style="justify-content:center">
-        <a class="ap-btn ap-btn-light" href="contact.html">Discuss Your Project ↗</a>
-        <a class="ap-btn" href="mailto:veltrixseo@gmail.com">Email Veltrix SEO</a>
+
+<!-- FINAL CTA -->
+
+<section class="section">
+
+  <div class="container">
+
+    <div class="cta-box reveal">
+
+      <span class="section-label">
+        YOUR NEXT STEP STARTS HERE
+      </span>
+
+      <h2>
+        Let's Build A
+        <span class="gradient">Stronger Digital Presence</span>
+        Together.
+      </h2>
+
+      <p>
+        Have a website to improve, a brand to grow
+        or a digital marketing goal to discuss?
+        Tell us what you are working towards.
+        We'd love to hear about your project.
+      </p>
+
+      <div class="cta-buttons">
+
+        <a href="contact.html" class="button">
+          Discuss Your Project ↗
+        </a>
+
+        <a href="mailto:veltrixseo@gmail.com" class="button button-outline">
+          Email Veltrix SEO
+        </a>
+
       </div>
+
     </div>
+
   </div>
+
 </section>
 
 </main>
 
+
+<!-- FOOTER -->
+
 <footer>
-  <div class="wrap">
-    <div class="foot">
-      <div>
-        <a class="logo" href="index.html">Veltrix <span>SEO</span></a>
-        <p>Helping businesses build stronger search visibility and meaningful social media presence.</p>
-        <a href="mailto:veltrixseo@gmail.com">veltrixseo@gmail.com</a>
+
+  <div class="container">
+
+    <div class="footer-grid">
+
+      <div class="footer-about">
+
+        <a href="index.html" class="logo">
+          Veltrix <span>SEO.</span>
+        </a>
+
+        <p>
+          Helping businesses build stronger search
+          visibility and meaningful social media presence
+          through focused digital strategies.
+        </p>
+
+        <a class="footer-email" href="mailto:veltrixseo@gmail.com">
+          veltrixseo@gmail.com
+        </a>
+
       </div>
+
+
       <div>
+
         <h3>Explore</h3>
-        <div class="footlinks">
+
+        <div class="footer-links">
+
           <a href="index.html">Home</a>
           <a href="about.html">About Us</a>
           <a href="portfolio.html">Portfolio</a>
           <a href="pricing.html">Pricing</a>
           <a href="contact.html">Contact</a>
+
         </div>
+
       </div>
+
+
       <div>
+
         <h3>Services</h3>
-        <div class="footlinks">
+
+        <div class="footer-links">
+
           <a href="seo-services.html">SEO Services</a>
           <a href="social-media.html">Social Media Marketing</a>
+          <a href="seo-services.html">Technical SEO</a>
+          <a href="seo-services.html">Local SEO</a>
           <a href="contact.html">Discuss a Project</a>
+
         </div>
+
       </div>
+
     </div>
-    <div class="copy">© 2026 Veltrix SEO. All rights reserved.</div>
+
+
+    <div class="footer-bottom">
+
+      <span>
+        © <span id="year"></span> Veltrix SEO. All rights reserved.
+      </span>
+
+      <span>
+        Smarter Search. Stronger Growth.
+      </span>
+
+    </div>
+
   </div>
+
 </footer>
 
+
+<!-- JAVASCRIPT -->
+
 <script>
-const aboutReveal = document.querySelectorAll('.about-page .ap-reveal');
 
-if ('IntersectionObserver' in window) {
-  const aboutObserver = new IntersectionObserver((entries, observer) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('ap-visible');
+// MOBILE MENU
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function() {
+
+  navLinks.classList.toggle("active");
+
+  menuToggle.textContent =
+    navLinks.classList.contains("active") ? "✕" : "☰";
+
+});
+
+
+// CLOSE MENU AFTER NAVIGATION
+
+document.querySelectorAll(".nav-links a").forEach(function(link) {
+
+  link.addEventListener("click", function() {
+
+    navLinks.classList.remove("active");
+    menuToggle.textContent = "☰";
+
+  });
+
+});
+
+
+// COPYRIGHT YEAR
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+
+
+// SCROLL REVEAL
+
+const revealObserver = new IntersectionObserver(
+
+  function(entries, observer) {
+
+    entries.forEach(function(entry) {
+
+      if(entry.isIntersecting) {
+
+        entry.target.classList.add("show");
+
         observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.12 });
 
-  aboutReveal.forEach(element => aboutObserver.observe(element));
-} else {
-  aboutReveal.forEach(element => element.classList.add('ap-visible'));
-}
+      }
+
+    });
+
+  },
+
+  {
+    threshold: 0.12
+  }
+
+);
+
+
+document.querySelectorAll(".reveal:not(.show)").forEach(function(element) {
+
+  revealObserver.observe(element);
+
+});
+
 </script>
 
 </body>
