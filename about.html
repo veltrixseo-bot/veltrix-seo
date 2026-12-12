@@ -1937,6 +1937,105 @@ footer h3 {
 
 </section>
 
+
+<!-- FAQ -->
+
+<section class="section section-dark">
+
+  <div class="container">
+
+    <div class="section-heading reveal">
+
+      <span class="section-label">HAVE QUESTIONS?</span>
+
+      <h2>
+        Get To Know Us
+        <span class="gradient">Better.</span>
+      </h2>
+
+      <p>
+        A few answers about our approach, services
+        and working relationship.
+      </p>
+
+    </div>
+
+
+    <div class="faq reveal">
+
+      <details>
+        <summary>What is Veltrix SEO focused on?</summary>
+
+        <p>
+          Veltrix SEO focuses on search engine optimisation
+          and social media marketing to help businesses
+          strengthen their online presence.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Do you work with different types of businesses?</summary>
+
+        <p>
+          We welcome enquiries from different industries
+          and business types. The appropriate services
+          depend on your goals, audience and requirements.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Can I enquire about a single SEO service?</summary>
+
+        <p>
+          Yes. You can discuss individual requirements
+          such as technical SEO, keyword research,
+          on-page optimisation or link building.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Do you provide social media marketing?</summary>
+
+        <p>
+          Yes. Social media support can include content
+          planning, profile management, creative direction
+          and performance review.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>How do I get started?</summary>
+
+        <p>
+          Visit our contact page and share some information
+          about your business, website and goals.
+          We can then discuss the next steps.
+        </p>
+      </details>
+
+
+      <details>
+        <summary>Can you guarantee search engine rankings?</summary>
+
+        <p>
+          No responsible SEO provider can guarantee
+          a particular ranking or timeline. Search
+          performance depends on many factors, including
+          competition, website condition and search engine changes.
+        </p>
+      </details>
+
+    </div>
+
+  </div>
+
+</section>
+
+
 <!-- FINAL CTA -->
 
 <section class="section">
@@ -2100,23 +2199,26 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
-   <!-- VELTRIX PREMIUM CURSOR HTML -->
-<div class="veltrix-cursor"></div>
-<div class="veltrix-cursor-ring"></div>
 
-<script>
 
 // SCROLL REVEAL
 
 const revealObserver = new IntersectionObserver(
 
   function(entries, observer) {
+
     entries.forEach(function(entry) {
+
       if(entry.isIntersecting) {
+
         entry.target.classList.add("show");
+
         observer.unobserve(entry.target);
+
       }
+
     });
+
   },
 
   {
@@ -2125,8 +2227,11 @@ const revealObserver = new IntersectionObserver(
 
 );
 
+
 document.querySelectorAll(".reveal:not(.show)").forEach(function(element) {
+
   revealObserver.observe(element);
+
 });
 
 </script>
