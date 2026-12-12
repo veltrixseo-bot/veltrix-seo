@@ -820,3 +820,230 @@ main > section:nth-of-type(even) .art {
   }
 }
 
+/* =====================================
+   VELTRIX SEO - PREMIUM GLOBAL REDESIGN
+===================================== */
+
+:root {
+  --ink: #19152e;
+  --muted: #716d83;
+  --purple: #7052ed;
+  --pink: #e45bbd;
+  --lavender: #f4f0ff;
+  --white: #ffffff;
+  --dark: #17142b;
+}
+
+/* REMOVE AUTOMATIC ALTERNATING DARK SECTIONS */
+main > section:nth-of-type(n) {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+}
+
+main > section:nth-of-type(n) h1,
+main > section:nth-of-type(n) h2,
+main > section:nth-of-type(n) h3,
+main > section:nth-of-type(n) strong {
+  color: var(--ink);
+}
+
+main > section:nth-of-type(n) p,
+main > section:nth-of-type(n) .muted,
+main > section:nth-of-type(n) .lead {
+  color: var(--muted);
+}
+
+/* HERO */
+main > section.hero {
+  background:
+    radial-gradient(ellipse at 85% 20%, #e9dcff 0%, transparent 35%),
+    radial-gradient(ellipse at 10% 90%, #ffe6f7 0%, transparent 30%),
+    #ffffff !important;
+}
+
+/* SOFT LAVENDER SECTIONS */
+main > section.soft {
+  background:
+    radial-gradient(circle at 90% 10%, #eee5ff 0%, transparent 35%),
+    #f6f3ff !important;
+}
+
+/* PREMIUM SECTION SPACING */
+.section {
+  padding: 115px 0 !important;
+}
+
+.wrap {
+  width: min(1160px, 90%) !important;
+}
+
+.center {
+  max-width: 800px;
+  margin: 0 auto 55px !important;
+}
+
+.center h2 {
+  margin-bottom: 18px;
+  font-size: clamp(32px, 4vw, 48px);
+  letter-spacing: -1.6px;
+}
+
+.center p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* BETTER CARD LAYOUT */
+.cards {
+  gap: 28px !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+main > section:nth-of-type(n) .card {
+  background: #ffffff !important;
+  color: var(--ink) !important;
+  padding: 34px !important;
+  border: 1px solid #e9e1fa !important;
+  border-radius: 22px !important;
+  min-height: 220px;
+  box-shadow: 0 12px 35px rgba(44, 26, 90, .055);
+  animation: none;
+}
+
+main > section:nth-of-type(n) .card p {
+  color: var(--muted) !important;
+  line-height: 1.85;
+  font-size: 15px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin: 18px 0 12px;
+  letter-spacing: -.4px;
+}
+
+.card .ico {
+  font-size: 38px;
+}
+
+/* 3D HOVER */
+.card {
+  transform-style: preserve-3d;
+  transition:
+    transform .5s cubic-bezier(.2,.8,.2,1),
+    box-shadow .5s ease,
+    border-color .5s ease !important;
+}
+
+.card:hover {
+  transform: perspective(1000px) translateY(-12px)
+    rotateX(3deg) rotateY(-3deg) !important;
+  border-color: #c58af6 !important;
+  box-shadow:
+    0 22px 55px rgba(112,82,237,.14),
+    0 0 25px rgba(228,91,189,.12) !important;
+}
+
+/* DARK SECTIONS - ONLY WHEN EXPLICITLY SELECTED */
+main > section.dark-section {
+  background:
+    radial-gradient(ellipse at 85% 0%, #35205c 0%, transparent 40%),
+    linear-gradient(135deg, #17142b, #211a3a) !important;
+  color: #ffffff !important;
+}
+
+main > section.dark-section h1,
+main > section.dark-section h2,
+main > section.dark-section h3,
+main > section.dark-section strong {
+  color: #ffffff !important;
+}
+
+main > section.dark-section p,
+main > section.dark-section .lead {
+  color: #c9c2df !important;
+}
+
+main > section.dark-section .card {
+  background: #211d36 !important;
+  color: #ffffff !important;
+  border-color: #554078 !important;
+}
+
+main > section.dark-section .card p {
+  color: #c9c2df !important;
+}
+
+main > section.dark-section .card:hover {
+  box-shadow:
+    0 20px 55px #0005,
+    0 0 25px #d66ac455 !important;
+}
+
+/* BUTTONS */
+.btn, .cta {
+  border-radius: 13px;
+  padding: 15px 25px;
+}
+
+/* BETTER CONTENT READABILITY */
+.section p {
+  line-height: 1.9;
+}
+
+.split {
+  gap: 65px !important;
+}
+
+/* TABLET */
+@media(max-width: 850px) {
+  .section {
+    padding: 85px 0 !important;
+  }
+
+  .cards {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px !important;
+  }
+}
+
+/* MOBILE */
+@media(max-width: 560px) {
+  .section {
+    padding: 65px 0 !important;
+  }
+
+  .wrap {
+    width: 90% !important;
+  }
+
+  .cards {
+    grid-template-columns: 1fr !important;
+    gap: 18px !important;
+  }
+
+  main > section:nth-of-type(n) .card {
+    padding: 26px !important;
+    min-height: auto;
+  }
+
+  .center {
+    margin-bottom: 35px !important;
+  }
+
+  .center h2 {
+    font-size: 30px;
+  }
+
+  .split {
+    gap: 30px !important;
+  }
+}
+
+@media(prefers-reduced-motion: reduce) {
+  .card {
+    transition: none !important;
+  }
+}
+
+
