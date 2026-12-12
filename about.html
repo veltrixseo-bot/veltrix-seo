@@ -2100,7 +2100,39 @@ document.querySelectorAll(".nav-links a").forEach(function(link) {
 
 document.getElementById("year").textContent =
   new Date().getFullYear();
+   <!-- VELTRIX PREMIUM CURSOR HTML -->
+<div class="veltrix-cursor"></div>
+<div class="veltrix-cursor-ring"></div>
 
+<script>
+
+// SCROLL REVEAL
+
+const revealObserver = new IntersectionObserver(
+
+  function(entries, observer) {
+    entries.forEach(function(entry) {
+      if(entry.isIntersecting) {
+        entry.target.classList.add("show");
+        observer.unobserve(entry.target);
+      }
+    });
+  },
+
+  {
+    threshold: 0.12
+  }
+
+);
+
+document.querySelectorAll(".reveal:not(.show)").forEach(function(element) {
+  revealObserver.observe(element);
+});
+
+</script>
+
+</body>
+</html>
 
 // SCROLL REVEAL
 
